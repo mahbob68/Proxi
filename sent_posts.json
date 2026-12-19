@@ -1,1 +1,17 @@
-
+{
+  "ProxyMTProto": {
+    "last_id": 54255,
+    "last_ts": 1797706800,
+    "last_time_tehran": "2026-12-19 22:30:00 IRST"
+  },
+  "Myporoxy": {
+    "last_id": 47533,
+    "last_ts": 1797698310,
+    "last_time_tehran": "2026-12-19 20:08:30 IRST"
+  },
+  "TelMTProto": {
+    "last_id": 35659,
+    "last_ts": 1797669001,
+    "last_time_tehran": "2026-12-19 12:00:01 IRST"
+  }
+}
