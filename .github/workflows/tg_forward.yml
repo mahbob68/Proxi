@@ -41,8 +41,8 @@ jobs:
           PROXY_TEST_TIMEOUT: "4"
           PROXY_MAX_PING_MS: "2000"
           SHOW_PING_ON_BUTTON: "true"
-          MAX_POSTS_PER_RUN: "3"
-          FIRST_RUN_POSTS_PER_CHANNEL: "3"
+          MAX_POSTS_PER_RUN: "10"
+          FIRST_RUN_POSTS_PER_CHANNEL: "10"
           DELAY_BETWEEN_POSTS: "3"
         run: python tg_bot.py
 
