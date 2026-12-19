@@ -47,8 +47,8 @@ jobs:
           RECHECK_EVERY_HOURS: "3"
           UPDATE_PARTIAL_POSTS: "true"
           MAX_TRACKED_POSTS: "100"
-          MAX_POSTS_PER_RUN: "6"
-          FIRST_RUN_POSTS_PER_CHANNEL: "2"
+          MAX_POSTS_PER_RUN: "12"
+          FIRST_RUN_POSTS_PER_CHANNEL: "3"
           DELAY_BETWEEN_POSTS: "3"
         run: python tg_bot.py
 
