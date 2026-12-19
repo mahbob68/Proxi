@@ -2,7 +2,7 @@ name: Telegram to Telegram Poster
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -37,20 +37,28 @@ jobs:
           ONLY_PROXY_POSTS: "true"
           SHOW_SECRET: "false"
           MAX_BUTTONS_PER_ROW: "2"
+          DEDUP_ACTIVE_PROXIES: "true"
           TEST_PROXIES: "true"
           PROXY_TEST_TIMEOUT: "4"
           PROXY_MAX_PING_MS: "2000"
           SHOW_PING_ON_BUTTON: "true"
-          MAX_POSTS_PER_RUN: "10"
-          FIRST_RUN_POSTS_PER_CHANNEL: "10"
+          ENABLE_AUTO_CLEANUP: "true"
+          CHECK_AFTER_HOURS: "3"
+          RECHECK_EVERY_HOURS: "3"
+          UPDATE_PARTIAL_POSTS: "true"
+          MAX_TRACKED_POSTS: "100"
+          MAX_POSTS_PER_RUN: "6"
+          FIRST_RUN_POSTS_PER_CHANNEL: "2"
           DELAY_BETWEEN_POSTS: "3"
         run: python tg_bot.py
 
-      - name: Save state (sent_posts.json)
+      - name: Save state files
         run: |
-          if [ -f sent_posts.json ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add sent_posts.json
-            git diff --staged --quiet || (git commit -m "Update sent_posts.json" && git push)
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in sent_posts.json published_posts.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
+          git diff --staged --quiet || (git commit -m "Update bot state" && git push)
