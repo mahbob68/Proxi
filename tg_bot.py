@@ -29,17 +29,27 @@ BLOCKED_WORDS_RAW = os.getenv(
 ONLY_PROXY_POSTS = os.getenv("ONLY_PROXY_POSTS", "true").lower() == "true"
 SHOW_SECRET = os.getenv("SHOW_SECRET", "false").lower() == "true"
 MAX_BUTTONS_PER_ROW = int(os.getenv("MAX_BUTTONS_PER_ROW", "2"))
+DEDUP_ACTIVE_PROXIES = os.getenv("DEDUP_ACTIVE_PROXIES", "true").lower() == "true"
 
+# تنظیمات تست پروکسی
 TEST_PROXIES = os.getenv("TEST_PROXIES", "true").lower() == "true"
 PROXY_TEST_TIMEOUT = float(os.getenv("PROXY_TEST_TIMEOUT", "4"))
 PROXY_MAX_PING_MS = int(os.getenv("PROXY_MAX_PING_MS", "2000"))
 SHOW_PING_ON_BUTTON = os.getenv("SHOW_PING_ON_BUTTON", "true").lower() == "true"
 
-MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN", "3"))
-FIRST_RUN_POSTS_PER_CHANNEL = int(os.getenv("FIRST_RUN_POSTS_PER_CHANNEL", "3"))
+# تنظیمات بررسی و حذف خودکار پست‌های خراب پس از انتشار
+ENABLE_AUTO_CLEANUP = os.getenv("ENABLE_AUTO_CLEANUP", "true").lower() == "true"
+CHECK_AFTER_HOURS = float(os.getenv("CHECK_AFTER_HOURS", "3"))
+RECHECK_EVERY_HOURS = float(os.getenv("RECHECK_EVERY_HOURS", "3"))
+UPDATE_PARTIAL_POSTS = os.getenv("UPDATE_PARTIAL_POSTS", "true").lower() == "true"
+MAX_TRACKED_POSTS = int(os.getenv("MAX_TRACKED_POSTS", "100"))
+
+MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN", "5"))
+FIRST_RUN_POSTS_PER_CHANNEL = int(os.getenv("FIRST_RUN_POSTS_PER_CHANNEL", "2"))
 DELAY_BETWEEN_POSTS = float(os.getenv("DELAY_BETWEEN_POSTS", "3"))
 
 STATE_FILE = "sent_posts.json"
+PUBLISHED_FILE = "published_posts.json"
 TG_API_BASE = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 HEADERS = {
@@ -55,20 +65,20 @@ SESSION.headers.update(HEADERS)
 PROXY_TEST_CACHE: dict[tuple[str, int], tuple[bool, Optional[int]]] = {}
 
 
-def load_state() -> dict:
-    if not os.path.exists(STATE_FILE):
-        return {}
+def load_json(path: str, default):
+    if not os.path.exists(path):
+        return default
     try:
-        with open(STATE_FILE, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
-            return data if isinstance(data, dict) else {}
+            return data if isinstance(data, type(default)) else default
     except Exception:
-        return {}
+        return default
 
 
-def save_state(state: dict) -> None:
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
+def save_json(path: str, data) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
 
 
 def normalize_channel_name(raw: str) -> str:
@@ -79,7 +89,7 @@ def normalize_channel_name(raw: str) -> str:
 
 
 def normalize_proxy_url(href: str) -> Optional[str]:
-    href = (href or "").strip()
+    href = (href or "").strip().rstrip(".,);]>")
     if not href:
         return None
 
@@ -113,23 +123,34 @@ def parse_proxy_params(url: str) -> Optional[tuple[str, int, str]]:
         return None
 
 
-def test_proxy_connection(server: str, port: int) -> tuple[bool, Optional[int]]:
+def proxy_signature(p: dict) -> tuple[str, int, str]:
+    return (p["server"].lower(), int(p["port"]), p["secret"])
+
+
+def test_proxy_connection(server: str, port: int, retries: int = 1) -> tuple[bool, Optional[int]]:
     cache_key = (server.lower(), port)
     if cache_key in PROXY_TEST_CACHE:
         return PROXY_TEST_CACHE[cache_key]
 
-    t0 = time.monotonic()
-    try:
-        with socket.create_connection((server, port), timeout=PROXY_TEST_TIMEOUT):
-            ping_ms = max(1, int((time.monotonic() - t0) * 1000))
-        ok = ping_ms <= PROXY_MAX_PING_MS
-        label = "PROXY OK" if ok else "PROXY SLOW"
-        print(f"[{label}] {server}:{port} -> {ping_ms}ms", flush=True)
-        result = (ok, ping_ms)
-    except OSError as err:
-        print(f"[PROXY FAIL] {server}:{port} -> {err}", flush=True)
-        result = (False, None)
+    last_err = None
+    for attempt in range(max(1, retries)):
+        t0 = time.monotonic()
+        try:
+            with socket.create_connection((server, port), timeout=PROXY_TEST_TIMEOUT):
+                ping_ms = max(1, int((time.monotonic() - t0) * 1000))
+            ok = ping_ms <= PROXY_MAX_PING_MS
+            label = "PROXY OK" if ok else "PROXY SLOW"
+            print(f"[{label}] {server}:{port} -> {ping_ms}ms", flush=True)
+            result = (ok, ping_ms)
+            PROXY_TEST_CACHE[cache_key] = result
+            return result
+        except OSError as err:
+            last_err = err
+            if attempt + 1 < retries:
+                time.sleep(1.5)
 
+    print(f"[PROXY FAIL] {server}:{port} -> {last_err}", flush=True)
+    result = (False, None)
     PROXY_TEST_CACHE[cache_key] = result
     return result
 
@@ -147,6 +168,50 @@ def ping_indicator(ping_ms: Optional[int]) -> str:
 def contains_blocked_word(text: str, blocked_words: list[str]) -> bool:
     low = text.lower()
     return any(word and word in low for word in blocked_words)
+
+
+def extract_proxies_from_message(msg, text_div, raw_text: str) -> list[dict]:
+    candidate_urls = []
+
+    # ۱. لینک دکمه‌های شیشه‌ای
+    for a_tag in msg.select("a.tgme_widget_message_inline_button[href]"):
+        candidate_urls.append(a_tag.get("href", ""))
+
+    # ۲. لینک‌های داخل متن پست (هایپرلینک)
+    if text_div is not None:
+        for a_tag in text_div.select("a[href]"):
+            candidate_urls.append(a_tag.get("href", ""))
+
+    # ۳. لینک‌های متنی خام داخل پیام
+    for match in re.findall(
+        r"(?:https?://(?:t\.me|telegram\.me)/proxy\?[^\s<>\"']+|tg://proxy\?[^\s<>\"']+)",
+        raw_text,
+        flags=re.IGNORECASE,
+    ):
+        candidate_urls.append(match)
+
+    proxies = []
+    seen = set()
+    for href in candidate_urls:
+        proxy_url = normalize_proxy_url(href)
+        if not proxy_url:
+            continue
+        params = parse_proxy_params(proxy_url)
+        if not params:
+            continue
+        server, port, secret = params
+        sig = (server.lower(), port, secret)
+        if sig in seen:
+            continue
+        seen.add(sig)
+        proxies.append({
+            "url": proxy_url,
+            "server": server,
+            "port": port,
+            "secret": secret,
+        })
+
+    return proxies
 
 
 def fetch_channel_posts(channel: str) -> list[dict]:
@@ -179,46 +244,26 @@ def fetch_channel_posts(channel: str) -> list[dict]:
                 br.replace_with("\n")
             raw_text = text_div.get_text()
 
-        proxy_links = []
-        seen = set()
-        for a_tag in msg.select("a.tgme_widget_message_inline_button[href]"):
-            proxy_url = normalize_proxy_url(a_tag.get("href", ""))
-            if not proxy_url:
-                continue
-            params = parse_proxy_params(proxy_url)
-            if not params:
-                continue
-            server, port, secret = params
-            dedup_key = (server.lower(), port, secret)
-            if dedup_key in seen:
-                continue
-            seen.add(dedup_key)
-            proxy_links.append({
-                "url": proxy_url,
-                "server": server,
-                "port": port,
-                "secret": secret,
-            })
-
-        if not proxy_links:
+        proxies = extract_proxies_from_message(msg, text_div, raw_text)
+        if not proxies:
             continue
 
         posts.append({
             "id": post_id,
             "data_post": data_post,
             "raw_text": raw_text,
-            "proxies": proxy_links,
+            "proxies": proxies,
         })
 
     posts.sort(key=lambda x: x["id"])
     return posts
 
 
-def collect_working_proxies(proxies: list[dict]) -> list[dict]:
+def collect_working_proxies(proxies: list[dict], retries: int = 1) -> list[dict]:
     working = []
     for p in proxies:
         if TEST_PROXIES:
-            ok, ping_ms = test_proxy_connection(p["server"], p["port"])
+            ok, ping_ms = test_proxy_connection(p["server"], int(p["port"]), retries=retries)
             if not ok:
                 continue
         else:
@@ -228,7 +273,6 @@ def collect_working_proxies(proxies: list[dict]) -> list[dict]:
         item["ping"] = ping_ms
         working.append(item)
 
-    # مرتب‌سازی از کمترین پینگ به بیشترین
     working.sort(key=lambda x: x["ping"] if x["ping"] is not None else 999999)
     return working
 
@@ -238,12 +282,12 @@ def build_bilingual_message(working_proxies: list[dict]) -> str:
 
     if len(working_proxies) == 1:
         p = working_proxies[0]
-        dot = ping_indicator(p["ping"])
+        dot = ping_indicator(p.get("ping"))
         lines.append("⚡ <b>MTProto Proxy | پروکسی پرسرعت تلگرام</b>")
         lines.append("")
         lines.append(f"🌐 <b>Server:</b> <code>{html.escape(p['server'])}</code>")
         lines.append(f"🔌 <b>Port:</b> <code>{p['port']}</code>")
-        if p["ping"] is not None:
+        if p.get("ping") is not None:
             lines.append(f"📶 <b>Ping:</b> <code>{p['ping']}ms</code> {dot}")
         if SHOW_SECRET:
             lines.append(f"🔑 <b>Secret:</b> <code>{html.escape(p['secret'])}</code>")
@@ -254,8 +298,8 @@ def build_bilingual_message(working_proxies: list[dict]) -> str:
         lines.append(f"⚡ <b>MTProto Proxy ({count} Servers) | پروکسی پرسرعت تلگرام</b>")
         lines.append("")
         for idx, p in enumerate(working_proxies, start=1):
-            dot = ping_indicator(p["ping"])
-            ping_part = f"<code>{p['ping']}ms</code>" if p["ping"] is not None else "<code>OK</code>"
+            dot = ping_indicator(p.get("ping"))
+            ping_part = f"<code>{p['ping']}ms</code>" if p.get("ping") is not None else "<code>OK</code>"
             lines.append(f"{idx}. {dot} <b>Ping:</b> {ping_part}  |  <b>Port:</b> <code>{p['port']}</code>")
         lines.append("")
         lines.append("👇 <b>Tap any button below | برای اتصال یکی را انتخاب کنید</b>")
@@ -276,8 +320,8 @@ def build_bilingual_message(working_proxies: list[dict]) -> str:
 def build_clean_keyboard(working_proxies: list[dict]) -> list[list[dict]]:
     buttons = []
     for p in working_proxies:
-        dot = ping_indicator(p["ping"])
-        if SHOW_PING_ON_BUTTON and p["ping"] is not None:
+        dot = ping_indicator(p.get("ping"))
+        if SHOW_PING_ON_BUTTON and p.get("ping") is not None:
             label = f"{dot} Connect · {p['ping']}ms"
         else:
             label = f"{dot} Connect"
@@ -306,7 +350,7 @@ def tg_api_call(method: str, data: dict) -> dict:
     return {"ok": False, "description": "Max retries exceeded"}
 
 
-def send_proxy_post(working_proxies: list[dict]) -> bool:
+def send_proxy_post(working_proxies: list[dict]) -> Optional[int]:
     text = build_bilingual_message(working_proxies)
     keyboard = build_clean_keyboard(working_proxies)
 
@@ -321,8 +365,138 @@ def send_proxy_post(working_proxies: list[dict]) -> bool:
     res = tg_api_call("sendMessage", data=payload)
     if not res.get("ok"):
         print(f"[ERR] خطا در ارسال پست: {res.get('description')}", flush=True)
-        return False
-    return True
+        return None
+    return (res.get("result") or {}).get("message_id")
+
+
+def edit_proxy_post(message_id: int, working_proxies: list[dict]) -> str:
+    """
+    خروجی: 'ok' | 'gone' | 'fail'
+    """
+    text = build_bilingual_message(working_proxies)
+    keyboard = build_clean_keyboard(working_proxies)
+
+    payload = {
+        "chat_id": TARGET_CHANNEL,
+        "message_id": message_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+        "reply_markup": json.dumps({"inline_keyboard": keyboard}, ensure_ascii=False),
+    }
+
+    res = tg_api_call("editMessageText", data=payload)
+    if res.get("ok"):
+        return "ok"
+
+    desc = (res.get("description") or "").lower()
+    if "message is not modified" in desc:
+        return "ok"
+    if "message to edit not found" in desc or "message_id_invalid" in desc:
+        return "gone"
+
+    print(f"[WARN] خطا در ویرایش پیام {message_id}: {res.get('description')}", flush=True)
+    return "fail"
+
+
+def delete_channel_post(message_id: int) -> str:
+    """
+    خروجی: 'deleted' | 'gone' | 'fail'
+    """
+    res = tg_api_call("deleteMessage", data={
+        "chat_id": TARGET_CHANNEL,
+        "message_id": message_id,
+    })
+    if res.get("ok"):
+        return "deleted"
+
+    desc = (res.get("description") or "").lower()
+    if (
+        "message to delete not found" in desc
+        or "message_id_invalid" in desc
+        or "message can't be deleted" in desc
+    ):
+        return "gone"
+
+    print(f"[WARN] خطا در حذف پیام {message_id} (دسترسی Delete Messages چک شود): {res.get('description')}", flush=True)
+    return "fail"
+
+
+def cleanup_dead_published_posts(published: list[dict]) -> list[dict]:
+    if not ENABLE_AUTO_CLEANUP or not published:
+        return published
+
+    print(f"\n🧹 بررسی سلامت پست‌های منتشرشده ({len(published)} پست تحت نظر)...", flush=True)
+    now = int(time.time())
+    min_age_sec = CHECK_AFTER_HOURS * 3600
+    recheck_sec = RECHECK_EVERY_HOURS * 3600
+
+    remaining = []
+    deleted_count = 0
+    edited_count = 0
+
+    for record in published:
+        msg_id = record.get("message_id")
+        proxies = record.get("proxies") or []
+        published_at = int(record.get("published_at", 0))
+        last_checked_at = int(record.get("last_checked_at", published_at))
+
+        if not msg_id or not proxies:
+            continue
+
+        # هنوز زمان اولین بررسی نرسیده
+        if (now - published_at) < min_age_sec:
+            remaining.append(record)
+            continue
+
+        # به‌تازگی بررسی شده
+        if (now - last_checked_at) < recheck_sec:
+            remaining.append(record)
+            continue
+
+        print(f"🔎 تست مجدد پست #{msg_id} ({len(proxies)} سرور)...", flush=True)
+        # دو بار تلاش برای جلوگیری از حذف اشتباه در قطعی لحظه‌ای
+        working = collect_working_proxies(proxies, retries=2)
+
+        if not working:
+            status = delete_channel_post(msg_id)
+            if status in ("deleted", "gone"):
+                deleted_count += 1
+                print(f"[CLEANUP] پست #{msg_id} حذف شد (همه پروکسی‌ها قطع بودند).", flush=True)
+                time.sleep(1)
+                continue
+            # اگر خطای موقت/دسترسی بود، نگهش می‌داریم تا نوبت بعد دوباره تلاش شود
+            record["last_checked_at"] = now
+            remaining.append(record)
+            continue
+
+        if len(working) < len(proxies) and UPDATE_PARTIAL_POSTS:
+            status = edit_proxy_post(msg_id, working)
+            if status == "gone":
+                continue
+            if status == "ok":
+                edited_count += 1
+                record["proxies"] = working
+                print(
+                    f"[UPDATE] پست #{msg_id} ویرایش شد ({len(proxies)} -> {len(working)} پروکسی سالم).",
+                    flush=True,
+                )
+                time.sleep(1)
+        else:
+            record["proxies"] = working
+
+        record["last_checked_at"] = now
+        remaining.append(record)
+
+    # حفظ جدیدترین پست‌ها در سقف مجاز
+    if len(remaining) > MAX_TRACKED_POSTS:
+        remaining = remaining[-MAX_TRACKED_POSTS:]
+
+    print(
+        f"✅ پایان پاک‌سازی | حذف‌شده: {deleted_count} | ویرایش‌شده: {edited_count} | فعال: {len(remaining)}",
+        flush=True,
+    )
+    return remaining
 
 
 def main() -> None:
@@ -334,7 +508,20 @@ def main() -> None:
     channels = [c for c in channels if c]
     blocked_words = [w.strip().lower() for w in BLOCKED_WORDS_RAW.split(",") if w.strip()]
 
-    state = load_state()
+    state = load_json(STATE_FILE, {})
+    published = load_json(PUBLISHED_FILE, [])
+
+    # ۱. ابتدا بررسی و حذف پروکسی‌های قطع‌شده از کانال
+    published = cleanup_dead_published_posts(published)
+    save_json(PUBLISHED_FILE, published)
+
+    # لیست پروکسی‌های فعال فعلی کانال برای جلوگیری از ارسال تکراری
+    active_proxy_sigs = set()
+    for rec in published:
+        for p in rec.get("proxies") or []:
+            active_proxy_sigs.add(proxy_signature(p))
+
+    # ۲. دریافت و انتشار پروکسی‌های جدید از کانال‌های مبدا
     total_sent = 0
 
     for ch in channels:
@@ -369,28 +556,56 @@ def main() -> None:
                 break
 
             if contains_blocked_word(post["raw_text"], blocked_words):
-                print(f"[SKIP] پست {post['data_post']} به دلیل کلمه تبلیغاتی رد شد.", flush=True)
+                print(f"[SKIP] پست {post['data_post']} تبلیغاتی بود و رد شد.", flush=True)
                 state[ch] = post["id"]
-                save_state(state)
+                save_json(STATE_FILE, state)
                 continue
 
-            working_proxies = collect_working_proxies(post["proxies"])
+            raw_proxies = post["proxies"]
+            if DEDUP_ACTIVE_PROXIES:
+                raw_proxies = [p for p in raw_proxies if proxy_signature(p) not in active_proxy_sigs]
+                if not raw_proxies:
+                    print(f"[SKIP] پروکسی‌های {post['data_post']} قبلاً در کانال فعال هستند.", flush=True)
+                    state[ch] = post["id"]
+                    save_json(STATE_FILE, state)
+                    continue
+
+            working_proxies = collect_working_proxies(raw_proxies, retries=1)
             if ONLY_PROXY_POSTS and not working_proxies:
                 print(f"[SKIP] پروکسی سالمی در {post['data_post']} نبود.", flush=True)
                 state[ch] = post["id"]
-                save_state(state)
+                save_json(STATE_FILE, state)
                 continue
 
-            if send_proxy_post(working_proxies):
+            msg_id = send_proxy_post(working_proxies)
+            if msg_id:
                 total_sent += 1
+                now = int(time.time())
                 state[ch] = post["id"]
-                save_state(state)
-                print(f"[OK] ارسال شد: {post['data_post']} | سالم: {len(working_proxies)}", flush=True)
+                published.append({
+                    "message_id": msg_id,
+                    "source": post["data_post"],
+                    "published_at": now,
+                    "last_checked_at": now,
+                    "proxies": working_proxies,
+                })
+                if len(published) > MAX_TRACKED_POSTS:
+                    published = published[-MAX_TRACKED_POSTS:]
+
+                for p in working_proxies:
+                    active_proxy_sigs.add(proxy_signature(p))
+
+                save_json(STATE_FILE, state)
+                save_json(PUBLISHED_FILE, published)
+                print(
+                    f"[OK] ارسال شد: {post['data_post']} -> پیام #{msg_id} | سالم: {len(working_proxies)}",
+                    flush=True,
+                )
                 time.sleep(DELAY_BETWEEN_POSTS)
             else:
                 print(f"[FAIL] ارسال {post['data_post']} ناموفق بود.", flush=True)
 
-    print(f"\n✅ پایان اجرا | تعداد پست ارسال‌شده: {total_sent}", flush=True)
+    print(f"\n✅ پایان اجرا | پست جدید ارسال‌شده: {total_sent} | پست فعال تحت نظر: {len(published)}", flush=True)
 
 
 if __name__ == "__main__":
