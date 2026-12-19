@@ -321,5 +321,27 @@
         "ping": 149
       }
     ]
+  },
+  {
+    "message_id": 42,
+    "source": "ProxyMTProto/54256",
+    "published_at": 1797710946,
+    "last_checked_at": 1797710946,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
+        "server": "media.davay.click",
+        "port": 443,
+        "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
+        "ping": 90
+      },
+      {
+        "url": "https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+        "server": "media.rabotaet.online",
+        "port": 443,
+        "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+        "ping": 111
+      }
+    ]
   }
 ]
