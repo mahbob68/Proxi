@@ -1,0 +1,97 @@
+[
+  {
+    "message_id": 25,
+    "source": "ProxyMTProto/54253",
+    "published_at": 1797705718,
+    "last_checked_at": 1797705718,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250",
+        "server": "pr.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "ede6397df0e9f9e084513bc792cc4250",
+        "ping": 124
+      },
+      {
+        "url": "https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca",
+        "server": "hide.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "15b83ef5e77d275f178d060abf6abeca",
+        "ping": 127
+      }
+    ]
+  },
+  {
+    "message_id": 26,
+    "source": "ProxyMTProto/54254",
+    "published_at": 1797705721,
+    "last_checked_at": 1797705721,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.80",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 81
+      },
+      {
+        "url": "https://t.me/proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.75",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 82
+      },
+      {
+        "url": "https://t.me/proxy?server=85.133.196.70&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.70",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 83
+      }
+    ]
+  },
+  {
+    "message_id": 27,
+    "source": "TelMTProto/35656",
+    "published_at": 1797705730,
+    "last_checked_at": 1797705730,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=bb42.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+        "server": "bb42.ir.meli-n13.info",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "ping": 192
+      },
+      {
+        "url": "https://t.me/proxy?server=vv44.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "server": "vv44.ir.ir.ir.meli-n12.info",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "ping": 201
+      }
+    ]
+  },
+  {
+    "message_id": 28,
+    "source": "TelMTProto/35659",
+    "published_at": 1797705733,
+    "last_checked_at": 1797705733,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=3fjs5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "server": "3fjs5.masi.ir.he6fhd.ru",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "ping": 197
+      },
+      {
+        "url": "https://t.me/proxy?server=7dhs2.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
+        "server": "7dhs2.ir.meli-n13.info",
+        "port": 8443,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "ping": 199
+      }
+    ]
+  }
+]
