@@ -1,1 +1,56 @@
+name: Telegram to Telegram Poster
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tg-to-tg-poster
+  cancel-in-progress: false
+
+jobs:
+  forward-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Telegram Forwarder
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TARGET_CHANNEL: ${{ secrets.TARGET_CHANNEL }}
+          SOURCE_CHANNELS: ${{ secrets.SOURCE_CHANNELS }}
+          FOOTER_TEXT: "@ProxyMT2027"
+          ONLY_PROXY_POSTS: "true"
+          ONLY_PROXY_BUTTONS: "true"
+          PROXY_BUTTON_TEXT: "اتصال ⚡"
+          TEST_PROXIES: "true"
+          PROXY_TEST_TIMEOUT: "4"
+          PROXY_MAX_PING_MS: "2000"
+          SHOW_PING_ON_BUTTON: "true"
+          MAX_POSTS_PER_RUN: "10"
+          FIRST_RUN_POSTS_PER_CHANNEL: "3"
+          DELAY_BETWEEN_POSTS: "3"
+        run: python tg_bot.py
+
+      - name: Save state (sent_posts.json)
+        run: |
+          if [ -f sent_posts.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sent_posts.json
+            git diff --staged --quiet || (git commit -m "Update sent_posts.json" && git push)
+          fi
 
