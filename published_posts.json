@@ -351,5 +351,20 @@
         "ping": 166
       }
     ]
+  },
+  {
+    "message_id": 53,
+    "source": "ProxyMTProto/54272",
+    "published_at": 1797766531,
+    "last_checked_at": 1797766531,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "server": "freeconnect.lol",
+        "port": 443,
+        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "ping": 213
+      }
+    ]
   }
 ]
