@@ -284,5 +284,27 @@
         "ping": 117
       }
     ]
+  },
+  {
+    "message_id": 49,
+    "source": "ProxyMTProto/54268",
+    "published_at": 1797759047,
+    "last_checked_at": 1797759047,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cherrystone.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
+        "server": "cherrystone.valencaroast.com",
+        "port": 8443,
+        "secret": "ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
+        "ping": 198
+      },
+      {
+        "url": "https://t.me/proxy?server=gingerfern.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d",
+        "server": "gingerfern.valencaroast.com",
+        "port": 8443,
+        "secret": "ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d",
+        "ping": 201
+      }
+    ]
   }
 ]
