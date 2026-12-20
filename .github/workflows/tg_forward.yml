@@ -36,7 +36,7 @@ jobs:
           MAX_BUTTONS_PER_ROW: "2"
           DEDUP_ACTIVE_PROXIES: "true"
           PROXY_TEST_TIMEOUT: "4"
-          GREEN_MAX_PING_MS: "150"
+          GREEN_MAX_PING_MS: "350"
           CLEANUP_MAX_PING_MS: "2000"
           SHOW_PING_ON_BUTTON: "true"
           MAX_POSTS_PER_RUN: "0"
