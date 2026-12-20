@@ -366,5 +366,34 @@
         "ping": 213
       }
     ]
+  },
+  {
+    "message_id": 54,
+    "source": "ProxyMTProto/54273",
+    "published_at": 1797768328,
+    "last_checked_at": 1797768328,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "nocloudnew.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 172
+      },
+      {
+        "url": "https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "3etare.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 176
+      },
+      {
+        "url": "https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "support.infinityhalo.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 179
+      }
+    ]
   }
 ]
