@@ -528,5 +528,20 @@
         "ping": 130
       }
     ]
+  },
+  {
+    "message_id": 62,
+    "source": "ProxyMTProto/54281",
+    "published_at": 1797782731,
+    "last_checked_at": 1797782731,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "im.dumaniltd.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 135
+      }
+    ]
   }
 ]
