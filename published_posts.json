@@ -336,5 +336,20 @@
         "ping": 205
       }
     ]
+  },
+  {
+    "message_id": 52,
+    "source": "ProxyMTProto/54271",
+    "published_at": 1797764466,
+    "last_checked_at": 1797764466,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
+        "server": "www.mtp-roto.info",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMjdCQ",
+        "ping": 166
+      }
+    ]
   }
 ]
