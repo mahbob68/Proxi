@@ -764,5 +764,27 @@
         "ping": 175
       }
     ]
+  },
+  {
+    "message_id": 77,
+    "source": "ProxyMTProto/54298",
+    "published_at": 1797840053,
+    "last_checked_at": 1797840053,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+        "server": "168.119.142.41",
+        "port": 443,
+        "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+        "ping": 97
+      },
+      {
+        "url": "https://t.me/proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+        "server": "65.109.147.39",
+        "port": 443,
+        "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+        "ping": 116
+      }
+    ]
   }
 ]
