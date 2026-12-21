@@ -430,28 +430,28 @@
     "message_id": 58,
     "source": "ProxyMTProto/54277",
     "published_at": 1797775257,
-    "last_checked_at": 1797775257,
+    "last_checked_at": 1797847258,
     "proxies": [
       {
-        "url": "https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "85.133.196.35",
-        "port": 8443,
+        "url": "https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.10",
+        "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 108
+        "ping": 138
       },
       {
         "url": "https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.15",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 114
+        "ping": 139
       },
       {
-        "url": "https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "62.60.223.10",
-        "port": 8080,
+        "url": "https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.35",
+        "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 117
+        "ping": 145
       }
     ]
   },
@@ -777,6 +777,21 @@
         "port": 443,
         "secret": "ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
         "ping": 205
+      }
+    ]
+  },
+  {
+    "message_id": 79,
+    "source": "ProxyMTProto/54302",
+    "published_at": 1797847259,
+    "last_checked_at": 1797847259,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=www.afusbansdkfi.info.&port=8081&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "www.afusbansdkfi.info",
+        "port": 8081,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 167
       }
     ]
   }
