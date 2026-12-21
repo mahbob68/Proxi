@@ -636,21 +636,21 @@
     "message_id": 70,
     "source": "ProxyMTProto/54290",
     "published_at": 1797798929,
-    "last_checked_at": 1797798929,
+    "last_checked_at": 1797870929,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "62.60.223.60",
-        "port": 8080,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 145
-      },
       {
         "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.55",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 150
+        "ping": 113
+      },
+      {
+        "url": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.60",
+        "port": 8080,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 117
       }
     ]
   },
