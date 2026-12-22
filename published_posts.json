@@ -1140,5 +1140,20 @@
         "ping": 199
       }
     ]
+  },
+  {
+    "message_id": 99,
+    "source": "ProxyMTProto/54340",
+    "published_at": 1797944458,
+    "last_checked_at": 1797944458,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
+        "server": "web.my-miner.info",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMjdCQ",
+        "ping": 207
+      }
+    ]
   }
 ]
