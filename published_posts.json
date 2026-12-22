@@ -474,14 +474,14 @@
     "message_id": 60,
     "source": "ProxyMTProto/54279",
     "published_at": 1797778855,
-    "last_checked_at": 1797850872,
+    "last_checked_at": 1797923150,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.196.50",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 148
+        "ping": 149
       }
     ]
   },
