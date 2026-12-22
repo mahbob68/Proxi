@@ -614,21 +614,21 @@
     "message_id": 70,
     "source": "ProxyMTProto/54290",
     "published_at": 1797798929,
-    "last_checked_at": 1797870929,
+    "last_checked_at": 1797942932,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.55",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 113
+        "ping": 89
       },
       {
         "url": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.60",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 117
+        "ping": 94
       }
     ]
   },
@@ -887,14 +887,14 @@
     "message_id": 86,
     "source": "ProxyMTProto/54314",
     "published_at": 1797870664,
-    "last_checked_at": 1797870664,
+    "last_checked_at": 1797942932,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
         "server": "barsik.subaru-volga.com",
         "port": 443,
         "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
-        "ping": 147
+        "ping": 212
       }
     ]
   },
