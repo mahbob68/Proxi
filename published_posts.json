@@ -1022,5 +1022,27 @@
         "ping": 206
       }
     ]
+  },
+  {
+    "message_id": 92,
+    "source": "ProxyMTProto/54329",
+    "published_at": 1797924648,
+    "last_checked_at": 1797924648,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=trailquill.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
+        "server": "trailquill.valencaroast.com",
+        "port": 8443,
+        "secret": "ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
+        "ping": 182
+      },
+      {
+        "url": "https://t.me/proxy?server=oceansail.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d",
+        "server": "oceansail.valencaroast.com",
+        "port": 8443,
+        "secret": "ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d",
+        "ping": 194
+      }
+    ]
   }
 ]
