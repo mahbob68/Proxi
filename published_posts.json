@@ -1155,5 +1155,20 @@
         "ping": 207
       }
     ]
+  },
+  {
+    "message_id": 100,
+    "source": "ProxyMTProto/54341",
+    "published_at": 1797946274,
+    "last_checked_at": 1797946274,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275",
+        "server": "cdnsurf.org",
+        "port": 443,
+        "secret": "ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275",
+        "ping": 166
+      }
+    ]
   }
 ]
