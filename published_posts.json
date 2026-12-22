@@ -924,14 +924,14 @@
     "message_id": 88,
     "source": "ProxyMTProto/54322",
     "published_at": 1797885051,
-    "last_checked_at": 1797885051,
+    "last_checked_at": 1797957330,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70",
         "server": "ad1.arixo.shop",
         "port": 443,
         "secret": "eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70",
-        "ping": 223
+        "ping": 195
       }
     ]
   },
@@ -1219,6 +1219,21 @@
         "port": 2053,
         "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
         "ping": 236
+      }
+    ]
+  },
+  {
+    "message_id": 103,
+    "source": "ProxyMTProto/54347",
+    "published_at": 1797957331,
+    "last_checked_at": 1797957331,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+        "server": "awd.subaru-volga.com",
+        "port": 443,
+        "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+        "ping": 180
       }
     ]
   }
