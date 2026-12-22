@@ -297,14 +297,14 @@
     "message_id": 50,
     "source": "ProxyMTProto/54269",
     "published_at": 1797761130,
-    "last_checked_at": 1797905462,
+    "last_checked_at": 1797977740,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
         "server": "185.19.40.108",
         "port": 4455,
         "secret": "dd104462821249bd7ac519130220c25d09",
-        "ping": 182
+        "ping": 153
       }
     ]
   },
