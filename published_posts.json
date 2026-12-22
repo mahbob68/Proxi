@@ -319,14 +319,14 @@
     "message_id": 51,
     "source": "ProxyMTProto/54270",
     "published_at": 1797762647,
-    "last_checked_at": 1797834649,
+    "last_checked_at": 1797906649,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=harbor.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d",
         "server": "harbor.valencaroast.com",
         "port": 8443,
         "secret": "ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d",
-        "ping": 144
+        "ping": 164
       }
     ]
   },
