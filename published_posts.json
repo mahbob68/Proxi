@@ -386,21 +386,21 @@
     "message_id": 56,
     "source": "ProxyMTProto/54275",
     "published_at": 1797771931,
-    "last_checked_at": 1797915949,
+    "last_checked_at": 1797987957,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "server": "bo0ji.co.uk",
-        "port": 443,
-        "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 209
-      },
       {
         "url": "https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "ir.closcloud.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 220
+        "ping": 196
+      },
+      {
+        "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+        "server": "bo0ji.co.uk",
+        "port": 443,
+        "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+        "ping": 217
       }
     ]
   },
