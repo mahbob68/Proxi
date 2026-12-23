@@ -1318,5 +1318,20 @@
         "ping": 210
       }
     ]
+  },
+  {
+    "message_id": 110,
+    "source": "ProxyMTProto/54383",
+    "published_at": 1798050653,
+    "last_checked_at": 1798050653,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "server": "dota2top.shop",
+        "port": 443,
+        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "ping": 147
+      }
+    ]
   }
 ]
