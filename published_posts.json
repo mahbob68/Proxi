@@ -1062,21 +1062,6 @@
     ]
   },
   {
-    "message_id": 97,
-    "source": "ProxyMTProto/54337",
-    "published_at": 1797939056,
-    "last_checked_at": 1798083330,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
-        "server": "cdncrest.org",
-        "port": 443,
-        "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
-        "ping": 192
-      }
-    ]
-  },
-  {
     "message_id": 98,
     "source": "ProxyMTProto/54339",
     "published_at": 1797942650,
