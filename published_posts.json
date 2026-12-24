@@ -1301,14 +1301,14 @@
     "message_id": 109,
     "source": "ProxyMTProto/54379",
     "published_at": 1798043450,
-    "last_checked_at": 1798043450,
+    "last_checked_at": 1798115751,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
         "server": "parts.kemerovo.online",
         "port": 443,
         "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
-        "ping": 210
+        "ping": 120
       }
     ]
   },
