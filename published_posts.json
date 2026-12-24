@@ -932,21 +932,21 @@
     "message_id": 90,
     "source": "ProxyMTProto/54326",
     "published_at": 1797919252,
-    "last_checked_at": 1798063266,
+    "last_checked_at": 1798135534,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
         "server": "broxy.saatchi.space",
         "port": 443,
         "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 156
+        "ping": 210
       },
       {
         "url": "https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
         "server": "pr.6ml.ir",
         "port": 443,
         "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 226
+        "ping": 340
       }
     ]
   },
