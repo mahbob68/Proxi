@@ -1555,5 +1555,20 @@
         "ping": 124
       }
     ]
+  },
+  {
+    "message_id": 123,
+    "source": "ProxyMTProto/54415",
+    "published_at": 1798135259,
+    "last_checked_at": 1798135259,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "Ariobarzanes.ir.igakwvwa.info",
+        "port": 7443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 166
+      }
+    ]
   }
 ]
