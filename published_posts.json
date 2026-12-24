@@ -1154,28 +1154,28 @@
     "message_id": 102,
     "source": "ProxyMTProto/54343",
     "published_at": 1797950133,
-    "last_checked_at": 1798022441,
+    "last_checked_at": 1798094450,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
         "server": "shared.ddproxy.xyz",
         "port": 443,
         "secret": "eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-        "ping": 199
-      },
-      {
-        "url": "https://t.me/proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-        "server": "max.donttouchmeon.com",
-        "port": 2053,
-        "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-        "ping": 221
+        "ping": 105
       },
       {
         "url": "https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
         "server": "cdn.donttouchmeon.com",
         "port": 2053,
         "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-        "ping": 233
+        "ping": 107
+      },
+      {
+        "url": "https://t.me/proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
+        "server": "max.donttouchmeon.com",
+        "port": 2053,
+        "secret": "ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
+        "ping": 120
       }
     ]
   },
