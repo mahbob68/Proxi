@@ -806,21 +806,21 @@
     "message_id": 84,
     "source": "ProxyMTProto/54309",
     "published_at": 1797859849,
-    "last_checked_at": 1798148735,
+    "last_checked_at": 1798220739,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=birch.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d",
         "server": "birch.valencaroast.com",
         "port": 8443,
         "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d",
-        "ping": 138
+        "ping": 179
       },
       {
         "url": "https://t.me/proxy?server=floraruby.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f666c6f7261727562792e76616c656e6361726f6173742e636f6d",
         "server": "floraruby.valencaroast.com",
         "port": 8443,
         "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f666c6f7261727562792e76616c656e6361726f6173742e636f6d",
-        "ping": 141
+        "ping": 191
       }
     ]
   },
