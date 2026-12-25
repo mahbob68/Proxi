@@ -1643,5 +1643,34 @@
         "ping": 159
       }
     ]
+  },
+  {
+    "message_id": 132,
+    "source": "ProxyMTProto/54438",
+    "published_at": 1798205742,
+    "last_checked_at": 1798205742,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
+        "server": "cdncrest.org",
+        "port": 443,
+        "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
+        "ping": 213
+      },
+      {
+        "url": "https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275",
+        "server": "cdncoast.com",
+        "port": 443,
+        "secret": "eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275",
+        "ping": 219
+      },
+      {
+        "url": "https://t.me/proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275",
+        "server": "cdncove.com",
+        "port": 443,
+        "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275",
+        "ping": 237
+      }
+    ]
   }
 ]
