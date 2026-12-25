@@ -357,28 +357,28 @@
     "message_id": 54,
     "source": "ProxyMTProto/54273",
     "published_at": 1797768328,
-    "last_checked_at": 1798128633,
+    "last_checked_at": 1798200642,
     "proxies": [
+      {
+        "url": "https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "support.infinityhalo.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 202
+      },
       {
         "url": "https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "nocloudnew.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 143
+        "ping": 217
       },
       {
         "url": "https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "3etare.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 248
-      },
-      {
-        "url": "https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-        "server": "support.infinityhalo.co.uk",
-        "port": 8443,
-        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 251
+        "ping": 343
       }
     ]
   },
@@ -688,14 +688,14 @@
     "message_id": 77,
     "source": "ProxyMTProto/54298",
     "published_at": 1797840053,
-    "last_checked_at": 1798128633,
+    "last_checked_at": 1798200642,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "65.109.147.39",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 127
+        "ping": 184
       }
     ]
   },
@@ -1279,21 +1279,21 @@
     "message_id": 113,
     "source": "ProxyMTProto/54386",
     "published_at": 1798056055,
-    "last_checked_at": 1798128333,
+    "last_checked_at": 1798200642,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.17",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 198
+        "ping": 140
       },
       {
         "url": "https://t.me/proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.47",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 206
+        "ping": 140
       }
     ]
   },
