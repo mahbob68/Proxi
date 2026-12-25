@@ -1434,28 +1434,28 @@
     "message_id": 121,
     "source": "ProxyMTProto/54407",
     "published_at": 1798120858,
-    "last_checked_at": 1798120858,
+    "last_checked_at": 1798192860,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-        "server": "puot.mozitop.co.uk",
-        "port": 8443,
-        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 117
-      },
       {
         "url": "https://t.me/proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
         "server": "Rudmoain.co.uk",
         "port": 443,
         "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "ping": 139
+        "ping": 127
+      },
+      {
+        "url": "https://t.me/proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "puot.mozitop.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 128
       },
       {
         "url": "https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "mio.mozitop.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 221
+        "ping": 216
       }
     ]
   },
@@ -1582,6 +1582,28 @@
         "port": 443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
         "ping": 105
+      }
+    ]
+  },
+  {
+    "message_id": 129,
+    "source": "ProxyMTProto/54431",
+    "published_at": 1798192861,
+    "last_checked_at": 1798192861,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.125",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 82
+      },
+      {
+        "url": "https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.125",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 87
       }
     ]
   }
