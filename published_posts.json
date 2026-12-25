@@ -1762,5 +1762,20 @@
         "ping": 199
       }
     ]
+  },
+  {
+    "message_id": 139,
+    "source": "ProxyMTProto/54452",
+    "published_at": 1798230647,
+    "last_checked_at": 1798230647,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
+        "server": "mobile.prxtg.top",
+        "port": 443,
+        "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
+        "ping": 198
+      }
+    ]
   }
 ]
