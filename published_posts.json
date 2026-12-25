@@ -1065,21 +1065,21 @@
     "message_id": 101,
     "source": "ProxyMTProto/54342",
     "published_at": 1797948059,
-    "last_checked_at": 1798092645,
+    "last_checked_at": 1798164940,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=Pooriyaye-vali.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "Pooriyaye-vali.ir.igakwvwa.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 194
+        "ping": 156
       },
       {
         "url": "https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "Strait-of-Hormuz.ir.bcsadwtgd.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 210
+        "ping": 164
       }
     ]
   },
