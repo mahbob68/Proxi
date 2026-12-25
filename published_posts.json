@@ -843,14 +843,14 @@
     "message_id": 85,
     "source": "ProxyMTProto/54313",
     "published_at": 1797868871,
-    "last_checked_at": 1798085438,
+    "last_checked_at": 1798157439,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
         "server": "web.mtp-roto.info",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 210
+        "ping": 187
       }
     ]
   },
