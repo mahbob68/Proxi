@@ -1628,5 +1628,20 @@
         "ping": 250
       }
     ]
+  },
+  {
+    "message_id": 131,
+    "source": "ProxyMTProto/54436",
+    "published_at": 1798201860,
+    "last_checked_at": 1798201860,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275",
+        "server": "cdnmarina.com",
+        "port": 443,
+        "secret": "ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275",
+        "ping": 159
+      }
+    ]
   }
 ]
