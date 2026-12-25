@@ -408,14 +408,14 @@
     "message_id": 57,
     "source": "ProxyMTProto/54276",
     "published_at": 1797773729,
-    "last_checked_at": 1798134644,
+    "last_checked_at": 1798206927,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
         "server": "www.tgda.best",
         "port": 443,
         "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-        "ping": 389
+        "ping": 400
       }
     ]
   },
