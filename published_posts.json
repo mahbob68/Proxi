@@ -1249,14 +1249,14 @@
     "message_id": 111,
     "source": "ProxyMTProto/54384",
     "published_at": 1798052457,
-    "last_checked_at": 1798124457,
+    "last_checked_at": 1798196459,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=api.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
         "server": "api.my-miner.info",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 207
+        "ping": 183
       }
     ]
   },
@@ -1604,6 +1604,28 @@
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
         "ping": 87
+      }
+    ]
+  },
+  {
+    "message_id": 130,
+    "source": "ProxyMTProto/54433",
+    "published_at": 1798196460,
+    "last_checked_at": 1798196460,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.196.85",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 88
+      },
+      {
+        "url": "https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.80",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 250
       }
     ]
   }
