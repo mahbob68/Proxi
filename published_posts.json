@@ -1345,21 +1345,21 @@
     "message_id": 116,
     "source": "ProxyMTProto/54390",
     "published_at": 1798090252,
-    "last_checked_at": 1798234836,
+    "last_checked_at": 1798306839,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=aldermeadow.brenktech.com&port=8443&secret=ee54dfb7a5854011f39c784a830829be68616c6465726d6561646f772e6272656e6b746563682e636f6d",
         "server": "aldermeadow.brenktech.com",
         "port": 8443,
         "secret": "ee54dfb7a5854011f39c784a830829be68616c6465726d6561646f772e6272656e6b746563682e636f6d",
-        "ping": 164
+        "ping": 201
       },
       {
         "url": "https://t.me/proxy?server=ash.tarvenlogic.com&port=8443&secret=ee54dfb7a5854011f39c784a830829be686173682e74617276656e6c6f6769632e636f6d",
         "server": "ash.tarvenlogic.com",
         "port": 8443,
         "secret": "ee54dfb7a5854011f39c784a830829be686173682e74617276656e6c6f6769632e636f6d",
-        "ping": 183
+        "ping": 202
       }
     ]
   },
