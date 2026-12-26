@@ -512,14 +512,14 @@
     "message_id": 63,
     "source": "ProxyMTProto/54282",
     "published_at": 1797784245,
-    "last_checked_at": 1798217437,
+    "last_checked_at": 1798289439,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
         "server": "media.mkim.click",
         "port": 443,
         "secret": "ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
-        "ping": 152
+        "ping": 163
       },
       {
         "url": "https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b",
@@ -769,21 +769,21 @@
     "message_id": 82,
     "source": "ProxyMTProto/54307",
     "published_at": 1797856529,
-    "last_checked_at": 1798217437,
+    "last_checked_at": 1798289439,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=baypath.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f626179706174682e76616c656e6361726f6173742e636f6d",
         "server": "baypath.valencaroast.com",
         "port": 8443,
         "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f626179706174682e76616c656e6361726f6173742e636f6d",
-        "ping": 146
+        "ping": 164
       },
       {
         "url": "https://t.me/proxy?server=mistpath.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f6d697374706174682e76616c656e6361726f6173742e636f6d",
         "server": "mistpath.valencaroast.com",
         "port": 8443,
         "secret": "eea8652a7b4f9ab0f8cc63e41736465f0f6d697374706174682e76616c656e6361726f6173742e636f6d",
-        "ping": 193
+        "ping": 220
       }
     ]
   },
@@ -1131,21 +1131,21 @@
     "message_id": 105,
     "source": "ProxyMTProto/54356",
     "published_at": 1798000532,
-    "last_checked_at": 1798217437,
+    "last_checked_at": 1798289439,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=sun.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d",
         "server": "sun.brenktech.com",
         "port": 8443,
         "secret": "ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d",
-        "ping": 176
+        "ping": 199
       },
       {
         "url": "https://t.me/proxy?server=kite.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d",
         "server": "kite.brenktech.com",
         "port": 8443,
         "secret": "ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d",
-        "ping": 176
+        "ping": 203
       }
     ]
   },
