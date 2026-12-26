@@ -1175,14 +1175,14 @@
     "message_id": 107,
     "source": "ProxyMTProto/54373",
     "published_at": 1798032931,
-    "last_checked_at": 1798177538,
+    "last_checked_at": 1798249836,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
         "server": "bogatyr.kemerovo.online",
         "port": 443,
         "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-        "ping": 95
+        "ping": 174
       }
     ]
   },
