@@ -578,28 +578,28 @@
     "message_id": 67,
     "source": "ProxyMTProto/54287",
     "published_at": 1797793837,
-    "last_checked_at": 1798227050,
+    "last_checked_at": 1798299052,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872",
-        "server": "iphone.sincevidaokthen.co.uk",
-        "port": 443,
-        "secret": "6fad7a2d1f258d09a776c9242ff16872",
-        "ping": 170
-      },
       {
         "url": "https://t.me/proxy?server=Melli.sincevidaokthen.co.uk&port=8443&secret=838619267a919dacbdef5e65f34a1043",
         "server": "Melli.sincevidaokthen.co.uk",
         "port": 8443,
         "secret": "838619267a919dacbdef5e65f34a1043",
-        "ping": 179
+        "ping": 175
       },
       {
         "url": "https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7",
         "server": "roto.sincevidaokthen.co.uk",
         "port": 443,
         "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
-        "ping": 190
+        "ping": 182
+      },
+      {
+        "url": "https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872",
+        "server": "iphone.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "6fad7a2d1f258d09a776c9242ff16872",
+        "ping": 314
       }
     ]
   },
