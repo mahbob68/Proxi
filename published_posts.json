@@ -1829,5 +1829,27 @@
         "ping": 123
       }
     ]
+  },
+  {
+    "message_id": 143,
+    "source": "ProxyMTProto/54463",
+    "published_at": 1798277452,
+    "last_checked_at": 1798277452,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b",
+        "server": "tvoi.click",
+        "port": 443,
+        "secret": "eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b",
+        "ping": 114
+      },
+      {
+        "url": "https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c",
+        "server": "vseti.lol",
+        "port": 443,
+        "secret": "ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c",
+        "ping": 128
+      }
+    ]
   }
 ]
