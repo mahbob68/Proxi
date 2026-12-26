@@ -644,21 +644,21 @@
     "message_id": 75,
     "source": "ProxyMTProto/54295",
     "published_at": 1797834650,
-    "last_checked_at": 1798195851,
+    "last_checked_at": 1798268132,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
-        "server": "alderridge.brenktech.com",
-        "port": 8443,
-        "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
-        "ping": 192
-      },
       {
         "url": "https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d",
         "server": "mist.tarvenlogic.com",
         "port": 8443,
         "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d",
-        "ping": 210
+        "ping": 197
+      },
+      {
+        "url": "https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
+        "server": "alderridge.brenktech.com",
+        "port": 8443,
+        "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
+        "ping": 203
       }
     ]
   },
