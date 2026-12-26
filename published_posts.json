@@ -312,14 +312,14 @@
     "message_id": 51,
     "source": "ProxyMTProto/54270",
     "published_at": 1797762647,
-    "last_checked_at": 1798195238,
+    "last_checked_at": 1798267241,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=harbor.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d",
         "server": "harbor.valencaroast.com",
         "port": 8443,
         "secret": "ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d",
-        "ping": 115
+        "ping": 125
       }
     ]
   },
@@ -1234,14 +1234,14 @@
     "message_id": 110,
     "source": "ProxyMTProto/54383",
     "published_at": 1798050653,
-    "last_checked_at": 1798195238,
+    "last_checked_at": 1798267241,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
         "server": "dota2top.shop",
         "port": 443,
         "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-        "ping": 158
+        "ping": 171
       }
     ]
   },
