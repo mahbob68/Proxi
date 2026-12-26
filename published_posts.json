@@ -1716,14 +1716,14 @@
     "message_id": 137,
     "source": "ProxyMTProto/54446",
     "published_at": 1798220131,
-    "last_checked_at": 1798220131,
+    "last_checked_at": 1798292140,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
         "server": "top.fastprx.top",
         "port": 443,
         "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-        "ping": 177
+        "ping": 240
       }
     ]
   },
