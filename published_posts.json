@@ -1205,14 +1205,14 @@
     "message_id": 111,
     "source": "ProxyMTProto/54384",
     "published_at": 1798052457,
-    "last_checked_at": 1798340751,
+    "last_checked_at": 1798413036,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=api.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
         "server": "api.my-miner.info",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 224
+        "ping": 209
       }
     ]
   },
@@ -1545,21 +1545,21 @@
     "message_id": 130,
     "source": "ProxyMTProto/54433",
     "published_at": 1798196460,
-    "last_checked_at": 1798340751,
+    "last_checked_at": 1798413036,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "62.60.223.80",
-        "port": 8443,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 148
-      },
       {
         "url": "https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.196.85",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 150
+        "ping": 138
+      },
+      {
+        "url": "https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.80",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 143
       }
     ]
   },
@@ -1687,21 +1687,21 @@
     "message_id": 141,
     "source": "ProxyMTProto/54458",
     "published_at": 1798268478,
-    "last_checked_at": 1798340751,
+    "last_checked_at": 1798413036,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.48&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.48",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 152
+        "ping": 141
       },
       {
         "url": "https://t.me/proxy?server=85.133.219.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.10",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 152
+        "ping": 147
       }
     ]
   },
