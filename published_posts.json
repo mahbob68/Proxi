@@ -2072,5 +2072,20 @@
         "ping": 198
       }
     ]
+  },
+  {
+    "message_id": 162,
+    "source": "ProxyMTProto/54528",
+    "published_at": 1798452061,
+    "last_checked_at": 1798452061,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=Sorena.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "Sorena.ir.igakwvwa.info",
+        "port": 7443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 223
+      }
+    ]
   }
 ]
