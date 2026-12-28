@@ -1308,14 +1308,14 @@
     "message_id": 117,
     "source": "ProxyMTProto/54391",
     "published_at": 1798092054,
-    "last_checked_at": 1798380351,
+    "last_checked_at": 1798452659,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=65.109.98.207&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "65.109.98.207",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 168
+        "ping": 169
       }
     ]
   },
