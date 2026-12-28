@@ -283,14 +283,14 @@
     "message_id": 52,
     "source": "ProxyMTProto/54271",
     "published_at": 1797764466,
-    "last_checked_at": 1798414247,
+    "last_checked_at": 1798486248,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
         "server": "www.mtp-roto.info",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 198
+        "ping": 207
       }
     ]
   },
@@ -2247,6 +2247,28 @@
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
         "ping": 101
+      }
+    ]
+  },
+  {
+    "message_id": 172,
+    "source": "ProxyMTProto/54547",
+    "published_at": 1798486249,
+    "last_checked_at": 1798486249,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=gaLlery.harborkiln.com&port=8443&secret=eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d",
+        "server": "gaLlery.harborkiln.com",
+        "port": 8443,
+        "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d",
+        "ping": 132
+      },
+      {
+        "url": "https://t.me/proxy?server=Cafe.orchardloaf.com&port=8443&secret=eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d",
+        "server": "Cafe.orchardloaf.com",
+        "port": 8443,
+        "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d",
+        "ping": 145
       }
     ]
   }
