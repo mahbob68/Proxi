@@ -1404,14 +1404,14 @@
     "message_id": 122,
     "source": "ProxyMTProto/54413",
     "published_at": 1798131656,
-    "last_checked_at": 1798348248,
+    "last_checked_at": 1798420537,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.70",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 148
+        "ping": 87
       }
     ]
   },
