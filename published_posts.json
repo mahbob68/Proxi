@@ -644,14 +644,14 @@
     "message_id": 78,
     "source": "ProxyMTProto/54299",
     "published_at": 1797841883,
-    "last_checked_at": 1798419945,
+    "last_checked_at": 1798491948,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
         "server": "download.antenna-mzt.live",
         "port": 443,
         "secret": "ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-        "ping": 214
+        "ping": 196
       }
     ]
   },
@@ -1664,21 +1664,21 @@
     "message_id": 142,
     "source": "ProxyMTProto/54462",
     "published_at": 1798275653,
-    "last_checked_at": 1798419945,
+    "last_checked_at": 1798491948,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=85.133.219.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "85.133.219.130",
-        "port": 8443,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 151
-      },
       {
         "url": "https://t.me/proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.120",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
         "ping": 151
+      },
+      {
+        "url": "https://t.me/proxy?server=85.133.219.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "85.133.219.130",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 152
       }
     ]
   },
