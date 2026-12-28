@@ -1723,14 +1723,14 @@
     "message_id": 144,
     "source": "ProxyMTProto/54465",
     "published_at": 1798281060,
-    "last_checked_at": 1798353326,
+    "last_checked_at": 1798425329,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70",
         "server": "zzzzzzzzzzzzzzzz.top",
         "port": 443,
         "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70",
-        "ping": 218
+        "ping": 201
       }
     ]
   },
