@@ -2146,5 +2146,20 @@
         "ping": 206
       }
     ]
+  },
+  {
+    "message_id": 166,
+    "source": "ProxyMTProto/54537",
+    "published_at": 1798468529,
+    "last_checked_at": 1798468529,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "server": "megaconnect.click",
+        "port": 443,
+        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "ping": 204
+      }
+    ]
   }
 ]
