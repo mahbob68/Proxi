@@ -1804,14 +1804,14 @@
     "message_id": 150,
     "source": "ProxyMTProto/54491",
     "published_at": 1798354856,
-    "last_checked_at": 1798426861,
+    "last_checked_at": 1798499133,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.112&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.112",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 119
+        "ping": 99
       }
     ]
   },
