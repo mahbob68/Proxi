@@ -1801,21 +1801,6 @@
     ]
   },
   {
-    "message_id": 149,
-    "source": "ProxyMTProto/54486",
-    "published_at": 1798345866,
-    "last_checked_at": 1798418144,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-        "server": "ultraproxy.shop",
-        "port": 443,
-        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-        "ping": 129
-      }
-    ]
-  },
-  {
     "message_id": 150,
     "source": "ProxyMTProto/54491",
     "published_at": 1798354856,
