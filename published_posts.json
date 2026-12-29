@@ -1841,14 +1841,14 @@
     "message_id": 152,
     "source": "ProxyMTProto/54496",
     "published_at": 1798367468,
-    "last_checked_at": 1798439730,
+    "last_checked_at": 1798512039,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664",
         "server": "vseti.cfd",
         "port": 443,
         "secret": "ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664",
-        "ping": 249
+        "ping": 119
       }
     ]
   },
