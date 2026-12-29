@@ -376,35 +376,6 @@
     ]
   },
   {
-    "message_id": 58,
-    "source": "ProxyMTProto/54277",
-    "published_at": 1797775257,
-    "last_checked_at": 1798497064,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "62.60.223.10",
-        "port": 8080,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 88
-      },
-      {
-        "url": "https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "85.133.196.35",
-        "port": 8443,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 88
-      },
-      {
-        "url": "https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-        "server": "62.60.223.15",
-        "port": 8080,
-        "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 89
-      }
-    ]
-  },
-  {
     "message_id": 59,
     "source": "ProxyMTProto/54278",
     "published_at": 1797777045,
@@ -2460,6 +2431,28 @@
         "port": 8443,
         "secret": "ee711fb715d5bf0c1290b0b53a0e834d616f616b2e74617276656e6c6f6769632e636f6d",
         "ping": 213
+      }
+    ]
+  },
+  {
+    "message_id": 183,
+    "source": "ProxyMTProto/54578",
+    "published_at": 1798569103,
+    "last_checked_at": 1798569103,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=hArvest.quincebarn.com&port=8443&secret=ee17749404d562f64136ba25c6f4163d7972697665722e6b657374726f627974652e636f6d",
+        "server": "hArvest.quincebarn.com",
+        "port": 8443,
+        "secret": "ee17749404d562f64136ba25c6f4163d7972697665722e6b657374726f627974652e636f6d",
+        "ping": 183
+      },
+      {
+        "url": "https://t.me/proxy?server=bUns.lanternloaf.com&port=8443&secret=ee17749404d562f64136ba25c6f4163d796865617468706174682e646f726e61766f6c742e636f6d",
+        "server": "bUns.lanternloaf.com",
+        "port": 8443,
+        "secret": "ee17749404d562f64136ba25c6f4163d796865617468706174682e646f726e61766f6c742e636f6d",
+        "ping": 228
       }
     ]
   }
