@@ -1330,14 +1330,14 @@
     "message_id": 119,
     "source": "ProxyMTProto/54395",
     "published_at": 1798099263,
-    "last_checked_at": 1798460138,
+    "last_checked_at": 1798532456,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.41",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 92
+        "ping": 91
       }
     ]
   },
