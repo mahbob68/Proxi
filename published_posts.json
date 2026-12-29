@@ -961,14 +961,14 @@
     "message_id": 95,
     "source": "ProxyMTProto/54334",
     "published_at": 1797933650,
-    "last_checked_at": 1798438841,
+    "last_checked_at": 1798511132,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.196.45",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 102
+        "ping": 86
       }
     ]
   },
