@@ -342,21 +342,21 @@
     "message_id": 56,
     "source": "ProxyMTProto/54275",
     "published_at": 1797771931,
-    "last_checked_at": 1798493450,
+    "last_checked_at": 1798565454,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
         "server": "bo0ji.co.uk",
         "port": 443,
         "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 146
+        "ping": 203
       },
       {
         "url": "https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "ir.closcloud.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 323
+        "ping": 1216
       }
     ]
   },
@@ -2438,6 +2438,28 @@
         "port": 8443,
         "secret": "ee0c935561cabb6ca6e9199d01ee182938616c646572706174682e6272656e6b746563682e636f6d",
         "ping": 239
+      }
+    ]
+  },
+  {
+    "message_id": 182,
+    "source": "ProxyMTProto/54576",
+    "published_at": 1798565456,
+    "last_checked_at": 1798565456,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=catalOg.tamarwood.com&port=8443&secret=ee711fb715d5bf0c1290b0b53a0e834d61616c646572706174682e6272656e6b746563682e636f6d",
+        "server": "catalOg.tamarwood.com",
+        "port": 8443,
+        "secret": "ee711fb715d5bf0c1290b0b53a0e834d61616c646572706174682e6272656e6b746563682e636f6d",
+        "ping": 189
+      },
+      {
+        "url": "https://t.me/proxy?server=Menu.cedarbakes.com&port=8443&secret=ee711fb715d5bf0c1290b0b53a0e834d616f616b2e74617276656e6c6f6769632e636f6d",
+        "server": "Menu.cedarbakes.com",
+        "port": 8443,
+        "secret": "ee711fb715d5bf0c1290b0b53a0e834d616f616b2e74617276656e6c6f6769632e636f6d",
+        "ping": 213
       }
     ]
   }
