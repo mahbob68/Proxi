@@ -858,21 +858,21 @@
     "message_id": 90,
     "source": "ProxyMTProto/54326",
     "published_at": 1797919252,
-    "last_checked_at": 1798496139,
+    "last_checked_at": 1798568155,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
         "server": "broxy.saatchi.space",
         "port": 443,
         "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 211
+        "ping": 218
       },
       {
         "url": "https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
         "server": "pr.6ml.ir",
         "port": 443,
         "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 349
+        "ping": 631
       }
     ]
   },
@@ -1404,14 +1404,14 @@
     "message_id": 123,
     "source": "ProxyMTProto/54415",
     "published_at": 1798135259,
-    "last_checked_at": 1798496139,
+    "last_checked_at": 1798568155,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "Ariobarzanes.ir.igakwvwa.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 186
+        "ping": 221
       }
     ]
   },
@@ -1537,14 +1537,14 @@
     "message_id": 133,
     "source": "ProxyMTProto/54439",
     "published_at": 1798207256,
-    "last_checked_at": 1798496139,
+    "last_checked_at": 1798568155,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
         "server": "web.my-miner.info",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 56
+        "ping": 226
       }
     ]
   },
