@@ -962,21 +962,21 @@
     "message_id": 101,
     "source": "ProxyMTProto/54342",
     "published_at": 1797948059,
-    "last_checked_at": 1798597853,
+    "last_checked_at": 1798669855,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "Strait-of-Hormuz.ir.bcsadwtgd.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 104
+        "ping": 174
       },
       {
         "url": "https://t.me/proxy?server=Pooriyaye-vali.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "Pooriyaye-vali.ir.igakwvwa.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 125
+        "ping": 233
       }
     ]
   },
@@ -2033,21 +2033,21 @@
     "message_id": 163,
     "source": "ProxyMTProto/54529",
     "published_at": 1798453848,
-    "last_checked_at": 1798597853,
+    "last_checked_at": 1798669855,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=caKEs.cedarbakes.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec6f616b2e74617276656e6c6f6769632e636f6d",
-        "server": "caKEs.cedarbakes.com",
-        "port": 8443,
-        "secret": "eed9fe66b4e3675c12e448203af46ae2ec6f616b2e74617276656e6c6f6769632e636f6d",
-        "ping": 132
-      },
       {
         "url": "https://t.me/proxy?server=TabLes.tamarwood.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec616c646572706174682e6272656e6b746563682e636f6d",
         "server": "TabLes.tamarwood.com",
         "port": 8443,
         "secret": "eed9fe66b4e3675c12e448203af46ae2ec616c646572706174682e6272656e6b746563682e636f6d",
-        "ping": 132
+        "ping": 153
+      },
+      {
+        "url": "https://t.me/proxy?server=caKEs.cedarbakes.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec6f616b2e74617276656e6c6f6769632e636f6d",
+        "server": "caKEs.cedarbakes.com",
+        "port": 8443,
+        "secret": "eed9fe66b4e3675c12e448203af46ae2ec6f616b2e74617276656e6c6f6769632e636f6d",
+        "ping": 207
       }
     ]
   },
