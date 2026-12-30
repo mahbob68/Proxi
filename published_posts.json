@@ -2003,14 +2003,14 @@
     "message_id": 161,
     "source": "ProxyMTProto/54516",
     "published_at": 1798403447,
-    "last_checked_at": 1798547732,
+    "last_checked_at": 1798620042,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70",
         "server": "k7.prxtg.top",
         "port": 8443,
         "secret": "eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70",
-        "ping": 331
+        "ping": 207
       }
     ]
   },
@@ -2122,21 +2122,21 @@
     "message_id": 168,
     "source": "ProxyMTProto/54541",
     "published_at": 1798475451,
-    "last_checked_at": 1798547732,
+    "last_checked_at": 1798620042,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=quincebArn.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d",
         "server": "quincebArn.com",
         "port": 8443,
         "secret": "ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d",
-        "ping": 195
+        "ping": 203
       },
       {
         "url": "https://t.me/proxy?server=laNternloaf.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d",
         "server": "laNternloaf.com",
         "port": 8443,
         "secret": "ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d",
-        "ping": 216
+        "ping": 204
       }
     ]
   },
