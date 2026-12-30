@@ -342,21 +342,21 @@
     "message_id": 56,
     "source": "ProxyMTProto/54275",
     "published_at": 1797771931,
-    "last_checked_at": 1798565454,
+    "last_checked_at": 1798637454,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "server": "bo0ji.co.uk",
-        "port": 443,
-        "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-        "ping": 203
-      },
       {
         "url": "https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "ir.closcloud.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 1216
+        "ping": 125
+      },
+      {
+        "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+        "server": "bo0ji.co.uk",
+        "port": 443,
+        "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+        "ping": 146
       }
     ]
   },
@@ -2564,6 +2564,28 @@
         "port": 8443,
         "secret": "ee4717fc62204565bed96635e6dedec6df72697665722e6b657374726f627974652e636f6d",
         "ping": 150
+      }
+    ]
+  },
+  {
+    "message_id": 190,
+    "source": "ProxyMTProto/54601",
+    "published_at": 1798637455,
+    "last_checked_at": 1798637455,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cedarbaKes.com&port=8443&secret=ee0bd570cde2e809421b4d04fd7d33972d6f616b2e74617276656e6c6f6769632e636f6d",
+        "server": "cedarbaKes.com",
+        "port": 8443,
+        "secret": "ee0bd570cde2e809421b4d04fd7d33972d6f616b2e74617276656e6c6f6769632e636f6d",
+        "ping": 145
+      },
+      {
+        "url": "https://t.me/proxy?server=tAmaRwood.com&port=8443&secret=ee0bd570cde2e809421b4d04fd7d33972d616c646572706174682e6272656e6b746563682e636f6d",
+        "server": "tAmaRwood.com",
+        "port": 8443,
+        "secret": "ee0bd570cde2e809421b4d04fd7d33972d616c646572706174682e6272656e6b746563682e636f6d",
+        "ping": 160
       }
     ]
   }
