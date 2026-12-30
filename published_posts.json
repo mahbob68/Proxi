@@ -409,14 +409,14 @@
     "message_id": 61,
     "source": "ProxyMTProto/54280",
     "published_at": 1797780646,
-    "last_checked_at": 1798573860,
+    "last_checked_at": 1798646131,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
         "server": "media.rabotaet.online",
         "port": 443,
         "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
-        "ping": 192
+        "ping": 150
       }
     ]
   },
@@ -873,21 +873,21 @@
     "message_id": 92,
     "source": "ProxyMTProto/54329",
     "published_at": 1797924648,
-    "last_checked_at": 1798573860,
+    "last_checked_at": 1798646131,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=trailquill.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
-        "server": "trailquill.valencaroast.com",
-        "port": 8443,
-        "secret": "ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
-        "ping": 155
-      },
       {
         "url": "https://t.me/proxy?server=oceansail.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d",
         "server": "oceansail.valencaroast.com",
         "port": 8443,
         "secret": "ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d",
-        "ping": 178
+        "ping": 142
+      },
+      {
+        "url": "https://t.me/proxy?server=trailquill.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
+        "server": "trailquill.valencaroast.com",
+        "port": 8443,
+        "secret": "ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d",
+        "ping": 152
       }
     ]
   },
@@ -1538,14 +1538,14 @@
     "message_id": 135,
     "source": "ProxyMTProto/54442",
     "published_at": 1798212654,
-    "last_checked_at": 1798573860,
+    "last_checked_at": 1798646131,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
         "server": "boost.fastprx.top",
         "port": 443,
         "secret": "ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
-        "ping": 210
+        "ping": 125
       }
     ]
   },
