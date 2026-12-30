@@ -947,14 +947,14 @@
     "message_id": 96,
     "source": "ProxyMTProto/54336",
     "published_at": 1797937253,
-    "last_checked_at": 1798587053,
+    "last_checked_at": 1798659060,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "65.109.98.231",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 172
+        "ping": 165
       }
     ]
   },
@@ -1827,21 +1827,21 @@
     "message_id": 153,
     "source": "ProxyMTProto/54498",
     "published_at": 1798371044,
-    "last_checked_at": 1798587053,
+    "last_checked_at": 1798659060,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=HarboRkiln.com&port=8443&secret=ee66d1339c057c608b2af321daef9ce65962617972696467652e76616c656e6361726f6173742e636f6d",
         "server": "HarboRkiln.com",
         "port": 8443,
         "secret": "ee66d1339c057c608b2af321daef9ce65962617972696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 225
+        "ping": 205
       },
       {
         "url": "https://t.me/proxy?server=orchardloAf.com&port=8443&secret=ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d",
         "server": "orchardloAf.com",
         "port": 8443,
         "secret": "ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 225
+        "ping": 245
       }
     ]
   },
@@ -2711,6 +2711,28 @@
         "port": 8443,
         "secret": "ee1cf90b2f4797f2b28f4a5a1a90116fb96d69737472696467652e76616c656e6361726f6173742e636f6d",
         "ping": 150
+      }
+    ]
+  },
+  {
+    "message_id": 197,
+    "source": "ProxyMTProto/54613",
+    "published_at": 1798659062,
+    "last_checked_at": 1798659062,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=OrcharD.quincebarn.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d",
+        "server": "OrcharD.quincebarn.com",
+        "port": 8443,
+        "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d",
+        "ping": 187
+      },
+      {
+        "url": "https://t.me/proxy?server=pasTRy.lanternloaf.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d",
+        "server": "pasTRy.lanternloaf.com",
+        "port": 8443,
+        "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d",
+        "ping": 203
       }
     ]
   }
