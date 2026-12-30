@@ -1864,21 +1864,21 @@
     "message_id": 155,
     "source": "ProxyMTProto/54508",
     "published_at": 1798389047,
-    "last_checked_at": 1798533332,
+    "last_checked_at": 1798605333,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=pastrY.lanternloaf.com&port=8443&secret=ee906edd65b59fa18ee8618b51ffa7e7ae6865617468706174682e646f726e61766f6c742e636f6d",
         "server": "pastrY.lanternloaf.com",
         "port": 8443,
         "secret": "ee906edd65b59fa18ee8618b51ffa7e7ae6865617468706174682e646f726e61766f6c742e636f6d",
-        "ping": 140
+        "ping": 93
       },
       {
         "url": "https://t.me/proxy?server=hArvEst.quincebarn.com&port=8443&secret=ee906edd65b59fa18ee8618b51ffa7e7ae72697665722e6b657374726f627974652e636f6d",
         "server": "hArvEst.quincebarn.com",
         "port": 8443,
         "secret": "ee906edd65b59fa18ee8618b51ffa7e7ae72697665722e6b657374726f627974652e636f6d",
-        "ping": 154
+        "ping": 122
       }
     ]
   },
@@ -2070,21 +2070,21 @@
     "message_id": 165,
     "source": "ProxyMTProto/54533",
     "published_at": 1798461054,
-    "last_checked_at": 1798533332,
+    "last_checked_at": 1798605333,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=recipES.orchardloaf.com&port=8443&secret=ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d",
-        "server": "recipES.orchardloaf.com",
-        "port": 8443,
-        "secret": "ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 115
-      },
       {
         "url": "https://t.me/proxy?server=stUDio.harborkiln.com&port=8443&secret=ee704fac4efe26f7011c97bcd5bd80a92462617972696467652e76616c656e6361726f6173742e636f6d",
         "server": "stUDio.harborkiln.com",
         "port": 8443,
         "secret": "ee704fac4efe26f7011c97bcd5bd80a92462617972696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 149
+        "ping": 123
+      },
+      {
+        "url": "https://t.me/proxy?server=recipES.orchardloaf.com&port=8443&secret=ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d",
+        "server": "recipES.orchardloaf.com",
+        "port": 8443,
+        "secret": "ee704fac4efe26f7011c97bcd5bd80a9246d69737472696467652e76616c656e6361726f6173742e636f6d",
+        "ping": 146
       }
     ]
   },
