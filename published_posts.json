@@ -2232,14 +2232,14 @@
     "message_id": 173,
     "source": "ProxyMTProto/54550",
     "published_at": 1798518649,
-    "last_checked_at": 1798518649,
+    "last_checked_at": 1798590928,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
         "server": "ultraproxy.shop",
         "port": 443,
         "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-        "ping": 185
+        "ping": 196
       }
     ]
   },
