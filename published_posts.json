@@ -2654,5 +2654,20 @@
         "ping": 144
       }
     ]
+  },
+  {
+    "message_id": 194,
+    "source": "ProxyMTProto/54608",
+    "published_at": 1798650056,
+    "last_checked_at": 1798650056,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=Best-persian.ir.ayolavqisvajk-jj.info.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "Best-persian.ir.ayolavqisvajk-jj.info",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 164
+      }
+    ]
   }
 ]
