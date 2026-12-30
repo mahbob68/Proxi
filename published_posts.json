@@ -1760,14 +1760,14 @@
     "message_id": 148,
     "source": "ProxyMTProto/54483",
     "published_at": 1798313462,
-    "last_checked_at": 1798602336,
+    "last_checked_at": 1798674337,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
         "server": "max.fastprx.top",
         "port": 443,
         "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
-        "ping": 142
+        "ping": 178
       }
     ]
   },
