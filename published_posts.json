@@ -2468,21 +2468,21 @@
     "message_id": 187,
     "source": "ProxyMTProto/54593",
     "published_at": 1798623049,
-    "last_checked_at": 1798623049,
+    "last_checked_at": 1798695064,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=dElIvery.tamarwood.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
-        "server": "dElIvery.tamarwood.com",
-        "port": 8443,
-        "secret": "eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
-        "ping": 157
-      },
       {
         "url": "https://t.me/proxy?server=caKes.cedarbakes.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d",
         "server": "caKes.cedarbakes.com",
         "port": 8443,
         "secret": "eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d",
-        "ping": 168
+        "ping": 190
+      },
+      {
+        "url": "https://t.me/proxy?server=dElIvery.tamarwood.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
+        "server": "dElIvery.tamarwood.com",
+        "port": 8443,
+        "secret": "eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
+        "ping": 215
       }
     ]
   },
@@ -2748,6 +2748,28 @@
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
         "ping": 143
+      }
+    ]
+  },
+  {
+    "message_id": 201,
+    "source": "ProxyMTProto/54618",
+    "published_at": 1798695066,
+    "last_checked_at": 1798695066,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=cEdarbaKes.com&port=8443&secret=ee25aabe950af98f1866d1c89d6912cecb6f616b2e74617276656e6c6f6769632e636f6d",
+        "server": "cEdarbaKes.com",
+        "port": 8443,
+        "secret": "ee25aabe950af98f1866d1c89d6912cecb6f616b2e74617276656e6c6f6769632e636f6d",
+        "ping": 190
+      },
+      {
+        "url": "https://t.me/proxy?server=tamArwOod.com&port=8443&secret=ee25aabe950af98f1866d1c89d6912cecb616c646572706174682e6272656e6b746563682e636f6d",
+        "server": "tamArwOod.com",
+        "port": 8443,
+        "secret": "ee25aabe950af98f1866d1c89d6912cecb616c646572706174682e6272656e6b746563682e636f6d",
+        "ping": 211
       }
     ]
   }
