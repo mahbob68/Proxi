@@ -1375,14 +1375,14 @@
     "message_id": 124,
     "source": "ProxyMTProto/54419",
     "published_at": 1798144252,
-    "last_checked_at": 1798649442,
+    "last_checked_at": 1798721734,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70",
         "server": "www.prxtg.top",
         "port": 443,
         "secret": "ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70",
-        "ping": 181
+        "ping": 333
       }
     ]
   },
