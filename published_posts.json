@@ -2809,5 +2809,27 @@
         "ping": 166
       }
     ]
+  },
+  {
+    "message_id": 204,
+    "source": "ProxyMTProto/54622",
+    "published_at": 1798702251,
+    "last_checked_at": 1798702251,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=OrcharD.quincebarn.com&port=8443&secret=ee80529189f360afb34340c33eb556378872697665722e6b657374726f627974652e636f6d",
+        "server": "OrcharD.quincebarn.com",
+        "port": 8443,
+        "secret": "ee80529189f360afb34340c33eb556378872697665722e6b657374726f627974652e636f6d",
+        "ping": 204
+      },
+      {
+        "url": "https://t.me/proxy?server=pAstRy.lanternloaf.com&port=8443&secret=ee80529189f360afb34340c33eb55637886865617468706174682e646f726e61766f6c742e636f6d",
+        "server": "pAstRy.lanternloaf.com",
+        "port": 8443,
+        "secret": "ee80529189f360afb34340c33eb55637886865617468706174682e646f726e61766f6c742e636f6d",
+        "ping": 228
+      }
+    ]
   }
 ]
