@@ -1050,21 +1050,21 @@
     "message_id": 106,
     "source": "ProxyMTProto/54359",
     "published_at": 1798007451,
-    "last_checked_at": 1798657257,
+    "last_checked_at": 1798729266,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=mistridge.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d726d69737472696467652e76616c656e6361726f6173742e636f6d",
         "server": "mistridge.valencaroast.com",
         "port": 8443,
         "secret": "ee4ceaa9419c02ddc0299ce83598280d726d69737472696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 164
+        "ping": 203
       },
       {
         "url": "https://t.me/proxy?server=bayhaven.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d72626179686176656e2e76616c656e6361726f6173742e636f6d",
         "server": "bayhaven.valencaroast.com",
         "port": 8443,
         "secret": "ee4ceaa9419c02ddc0299ce83598280d72626179686176656e2e76616c656e6361726f6173742e636f6d",
-        "ping": 177
+        "ping": 213
       }
     ]
   },
@@ -2991,6 +2991,21 @@
         "port": 443,
         "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70",
         "ping": 274
+      }
+    ]
+  },
+  {
+    "message_id": 214,
+    "source": "ProxyMTProto/54637",
+    "published_at": 1798729268,
+    "last_checked_at": 1798729268,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=49.13.190.14&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "server": "49.13.190.14",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "ping": 149
       }
     ]
   }
