@@ -1072,14 +1072,14 @@
     "message_id": 107,
     "source": "ProxyMTProto/54373",
     "published_at": 1798032931,
-    "last_checked_at": 1798610730,
+    "last_checked_at": 1798682730,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
         "server": "bogatyr.kemerovo.online",
         "port": 443,
         "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-        "ping": 128
+        "ping": 147
       }
     ]
   },
@@ -1908,28 +1908,28 @@
     "message_id": 158,
     "source": "ProxyMTProto/54511",
     "published_at": 1798394455,
-    "last_checked_at": 1798610730,
+    "last_checked_at": 1798682730,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "speed.runserver.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 125
+        "ping": 140
       },
       {
         "url": "https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "bimeh.my-moon.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 130
+        "ping": 160
       },
       {
         "url": "https://t.me/proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "e3fand.fesgheli.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 140
+        "ping": 178
       }
     ]
   },
@@ -2277,28 +2277,6 @@
         "port": 8443,
         "secret": "ee9077f66b2c6a06fa59d8da417576a56d616c646572706174682e6272656e6b746563682e636f6d",
         "ping": 221
-      }
-    ]
-  },
-  {
-    "message_id": 177,
-    "source": "ProxyMTProto/54561",
-    "published_at": 1798538476,
-    "last_checked_at": 1798610730,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=45.133.209.41&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-        "server": "45.133.209.41",
-        "port": 443,
-        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 106
-      },
-      {
-        "url": "https://t.me/proxy?server=83.141.84.110&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-        "server": "83.141.84.110",
-        "port": 443,
-        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 109
       }
     ]
   },
