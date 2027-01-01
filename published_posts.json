@@ -446,21 +446,21 @@
     "message_id": 66,
     "source": "ProxyMTProto/54286",
     "published_at": 1797791751,
-    "last_checked_at": 1798731071,
+    "last_checked_at": 1798803340,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-        "server": "4x4.subaru-volga.com",
-        "port": 443,
-        "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-        "ping": 177
-      },
       {
         "url": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
         "server": "valenki.kemerovo.online",
         "port": 443,
         "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-        "ping": 231
+        "ping": 184
+      },
+      {
+        "url": "https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+        "server": "4x4.subaru-volga.com",
+        "port": 443,
+        "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+        "ping": 272
       }
     ]
   },
@@ -895,7 +895,7 @@
     "message_id": 96,
     "source": "ProxyMTProto/54336",
     "published_at": 1797937253,
-    "last_checked_at": 1798731071,
+    "last_checked_at": 1798803340,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
@@ -1531,14 +1531,14 @@
     "message_id": 138,
     "source": "ProxyMTProto/54449",
     "published_at": 1798225276,
-    "last_checked_at": 1798731071,
+    "last_checked_at": 1798803340,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=arash-kamangir.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "arash-kamangir.ir.igakwvwa.info",
         "port": 7443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 210
+        "ping": 322
       }
     ]
   },
@@ -1760,21 +1760,21 @@
     "message_id": 153,
     "source": "ProxyMTProto/54498",
     "published_at": 1798371044,
-    "last_checked_at": 1798731071,
+    "last_checked_at": 1798803340,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=orchardloAf.com&port=8443&secret=ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d",
         "server": "orchardloAf.com",
         "port": 8443,
         "secret": "ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 207
+        "ping": 189
       },
       {
         "url": "https://t.me/proxy?server=HarboRkiln.com&port=8443&secret=ee66d1339c057c608b2af321daef9ce65962617972696467652e76616c656e6361726f6173742e636f6d",
         "server": "HarboRkiln.com",
         "port": 8443,
         "secret": "ee66d1339c057c608b2af321daef9ce65962617972696467652e76616c656e6361726f6173742e636f6d",
-        "ping": 231
+        "ping": 207
       }
     ]
   },
@@ -2629,7 +2629,7 @@
     "message_id": 197,
     "source": "ProxyMTProto/54613",
     "published_at": 1798659062,
-    "last_checked_at": 1798731071,
+    "last_checked_at": 1798803340,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=pasTRy.lanternloaf.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d",
@@ -2643,7 +2643,7 @@
         "server": "OrcharD.quincebarn.com",
         "port": 8443,
         "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d",
-        "ping": 237
+        "ping": 229
       }
     ]
   },
