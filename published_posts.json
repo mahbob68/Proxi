@@ -2239,28 +2239,28 @@
     "message_id": 179,
     "source": "ProxyMTProto/54563",
     "published_at": 1798542061,
-    "last_checked_at": 1798758637,
+    "last_checked_at": 1798830931,
     "proxies": [
       {
-        "url": "https://t.me/proxy?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-        "server": "194.120.230.40",
+        "url": "https://t.me/proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+        "server": "194.120.230.26",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 117
+        "ping": 118
       },
       {
         "url": "https://t.me/proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "176.65.135.69",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 118
+        "ping": 120
       },
       {
-        "url": "https://t.me/proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-        "server": "194.120.230.26",
+        "url": "https://t.me/proxy?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+        "server": "194.120.230.40",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 120
+        "ping": 121
       }
     ]
   },
@@ -2386,14 +2386,14 @@
     "message_id": 186,
     "source": "ProxyMTProto/54588",
     "published_at": 1798614066,
-    "last_checked_at": 1798758637,
+    "last_checked_at": 1798830931,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.116",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 120
+        "ping": 119
       }
     ]
   },
