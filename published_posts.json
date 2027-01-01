@@ -733,21 +733,21 @@
     "message_id": 87,
     "source": "ProxyMTProto/54319",
     "published_at": 1797879652,
-    "last_checked_at": 1798746037,
+    "last_checked_at": 1798818347,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.34",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 133
+        "ping": 153
       },
       {
         "url": "https://t.me/proxy?server=85.133.219.43&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.43",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 134
+        "ping": 157
       }
     ]
   },
@@ -1227,21 +1227,21 @@
     "message_id": 118,
     "source": "ProxyMTProto/54393",
     "published_at": 1798095929,
-    "last_checked_at": 1798746037,
+    "last_checked_at": 1798818347,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.105",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 131
+        "ping": 149
       },
       {
         "url": "https://t.me/proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.196.105",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 134
+        "ping": 151
       }
     ]
   },
@@ -1693,14 +1693,14 @@
     "message_id": 148,
     "source": "ProxyMTProto/54483",
     "published_at": 1798313462,
-    "last_checked_at": 1798746342,
+    "last_checked_at": 1798818347,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
         "server": "max.fastprx.top",
         "port": 443,
         "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
-        "ping": 169
+        "ping": 152
       }
     ]
   },
