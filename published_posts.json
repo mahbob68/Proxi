@@ -3279,5 +3279,34 @@
         "ping": 318
       }
     ]
+  },
+  {
+    "message_id": 231,
+    "source": "ProxyMTProto/54677",
+    "published_at": 1798830330,
+    "last_checked_at": 1798830330,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=213.207.241.26&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "213.207.241.26",
+        "port": 8443,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 134
+      },
+      {
+        "url": "https://t.me/proxy?server=persian.gulf.ir.bcsadwtgd.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+        "server": "persian.gulf.ir.bcsadwtgd.info",
+        "port": 88,
+        "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+        "ping": 197
+      },
+      {
+        "url": "https://t.me/proxy?server=Sorena.ir.igakwvwa.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+        "server": "Sorena.ir.igakwvwa.info",
+        "port": 88,
+        "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+        "ping": 293
+      }
+    ]
   }
 ]
