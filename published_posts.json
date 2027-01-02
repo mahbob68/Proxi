@@ -3064,21 +3064,21 @@
     "message_id": 227,
     "source": "ProxyMTProto/54668",
     "published_at": 1798813843,
-    "last_checked_at": 1798813843,
+    "last_checked_at": 1798886144,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=quincEbarN.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd7175696e63656261726e2e636f6d",
         "server": "quincEbarN.com",
         "port": 8443,
         "secret": "ee99d70df7dca76a6b1090856749b9ccfd7175696e63656261726e2e636f6d",
-        "ping": 152
+        "ping": 191
       },
       {
         "url": "https://t.me/proxy?server=lantErnloaF.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd6c616e7465726e6c6f61662e636f6d",
         "server": "lantErnloaF.com",
         "port": 8443,
         "secret": "ee99d70df7dca76a6b1090856749b9ccfd6c616e7465726e6c6f61662e636f6d",
-        "ping": 164
+        "ping": 210
       }
     ]
   },
