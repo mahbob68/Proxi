@@ -177,28 +177,6 @@
     ]
   },
   {
-    "message_id": 48,
-    "source": "ProxyMTProto/54267",
-    "published_at": 1797757528,
-    "last_checked_at": 1798839635,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=65.21.227.204&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-        "server": "65.21.227.204",
-        "port": 443,
-        "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 161
-      },
-      {
-        "url": "https://t.me/proxy?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-        "server": "65.109.106.179",
-        "port": 443,
-        "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 162
-      }
-    ]
-  },
-  {
     "message_id": 49,
     "source": "ProxyMTProto/54268",
     "published_at": 1797759047,
@@ -2268,21 +2246,21 @@
     "message_id": 187,
     "source": "ProxyMTProto/54593",
     "published_at": 1798623049,
-    "last_checked_at": 1798839635,
+    "last_checked_at": 1798911936,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=dElIvery.tamarwood.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
         "server": "dElIvery.tamarwood.com",
         "port": 8443,
         "secret": "eebfa51c6df79b8b6e88757b06c07b94b8616c646572706174682e6272656e6b746563682e636f6d",
-        "ping": 209
+        "ping": 205
       },
       {
         "url": "https://t.me/proxy?server=caKes.cedarbakes.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d",
         "server": "caKes.cedarbakes.com",
         "port": 8443,
         "secret": "eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d",
-        "ping": 216
+        "ping": 206
       }
     ]
   },
@@ -2548,21 +2526,21 @@
     "message_id": 201,
     "source": "ProxyMTProto/54618",
     "published_at": 1798695066,
-    "last_checked_at": 1798839635,
+    "last_checked_at": 1798911936,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=cEdarbaKes.com&port=8443&secret=ee25aabe950af98f1866d1c89d6912cecb6f616b2e74617276656e6c6f6769632e636f6d",
         "server": "cEdarbaKes.com",
         "port": 8443,
         "secret": "ee25aabe950af98f1866d1c89d6912cecb6f616b2e74617276656e6c6f6769632e636f6d",
-        "ping": 199
+        "ping": 189
       },
       {
         "url": "https://t.me/proxy?server=tamArwOod.com&port=8443&secret=ee25aabe950af98f1866d1c89d6912cecb616c646572706174682e6272656e6b746563682e636f6d",
         "server": "tamArwOod.com",
         "port": 8443,
         "secret": "ee25aabe950af98f1866d1c89d6912cecb616c646572706174682e6272656e6b746563682e636f6d",
-        "ping": 210
+        "ping": 203
       }
     ]
   },
