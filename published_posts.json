@@ -962,14 +962,14 @@
     "message_id": 107,
     "source": "ProxyMTProto/54373",
     "published_at": 1798032931,
-    "last_checked_at": 1798827349,
+    "last_checked_at": 1798899634,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
         "server": "bogatyr.kemerovo.online",
         "port": 443,
         "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-        "ping": 183
+        "ping": 143
       }
     ]
   },
@@ -1309,14 +1309,14 @@
     "message_id": 127,
     "source": "ProxyMTProto/54422",
     "published_at": 1798178466,
-    "last_checked_at": 1798827632,
+    "last_checked_at": 1798899634,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.219.37&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.219.37",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 90
+        "ping": 114
       }
     ]
   },
@@ -1753,28 +1753,28 @@
     "message_id": 158,
     "source": "ProxyMTProto/54511",
     "published_at": 1798394455,
-    "last_checked_at": 1798827349,
+    "last_checked_at": 1798899634,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "speed.runserver.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 203
-      },
-      {
-        "url": "https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-        "server": "bimeh.my-moon.co.uk",
-        "port": 8443,
-        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 210
+        "ping": 169
       },
       {
         "url": "https://t.me/proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "e3fand.fesgheli.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 215
+        "ping": 170
+      },
+      {
+        "url": "https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+        "server": "bimeh.my-moon.co.uk",
+        "port": 8443,
+        "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+        "ping": 184
       }
     ]
   },
@@ -2268,14 +2268,14 @@
     "message_id": 185,
     "source": "ProxyMTProto/54586",
     "published_at": 1798611039,
-    "last_checked_at": 1798827632,
+    "last_checked_at": 1798899634,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=85.133.196.180&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "85.133.196.180",
         "port": 8443,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 83
+        "ping": 118
       }
     ]
   },
