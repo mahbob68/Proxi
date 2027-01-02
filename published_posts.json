@@ -2866,21 +2866,21 @@
     "message_id": 218,
     "source": "ProxyMTProto/54646",
     "published_at": 1798745445,
-    "last_checked_at": 1798817445,
+    "last_checked_at": 1798889725,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=62.60.223.135&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.135",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 112
+        "ping": 83
       },
       {
         "url": "https://t.me/proxy?server=62.60.223.175&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
         "server": "62.60.223.175",
         "port": 8080,
         "secret": "EERighJJvXrFGRMCIMJdCQ",
-        "ping": 113
+        "ping": 84
       }
     ]
   },
