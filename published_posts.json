@@ -1919,21 +1919,6 @@
     ]
   },
   {
-    "message_id": 167,
-    "source": "ProxyMTProto/54540",
-    "published_at": 1798473659,
-    "last_checked_at": 1798834536,
-    "proxies": [
-      {
-        "url": "https://t.me/proxy?server=Harry-Butter.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
-        "server": "Harry-Butter.my-miner.info",
-        "port": 8443,
-        "secret": "EERighJJvXrFGRMCIMjdCQ",
-        "ping": 76
-      }
-    ]
-  },
-  {
     "message_id": 168,
     "source": "ProxyMTProto/54541",
     "published_at": 1798475451,
