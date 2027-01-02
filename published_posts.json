@@ -977,28 +977,28 @@
     "message_id": 108,
     "source": "ProxyMTProto/54378",
     "published_at": 1798041658,
-    "last_checked_at": 1798835124,
+    "last_checked_at": 1798907126,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "dns.speed-benz.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 105
+        "ping": 125
       },
       {
         "url": "https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "premium.speed-benz.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 111
+        "ping": 125
       },
       {
         "url": "https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
         "server": "ving.mozitop.co.uk",
         "port": 8443,
         "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-        "ping": 120
+        "ping": 136
       }
     ]
   },
