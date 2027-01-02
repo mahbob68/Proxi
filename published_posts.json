@@ -180,21 +180,21 @@
     "message_id": 49,
     "source": "ProxyMTProto/54268",
     "published_at": 1797759047,
-    "last_checked_at": 1798840852,
+    "last_checked_at": 1798912855,
     "proxies": [
-      {
-        "url": "https://t.me/proxy?server=cherrystone.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
-        "server": "cherrystone.valencaroast.com",
-        "port": 8443,
-        "secret": "ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
-        "ping": 145
-      },
       {
         "url": "https://t.me/proxy?server=gingerfern.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d",
         "server": "gingerfern.valencaroast.com",
         "port": 8443,
         "secret": "ee28ad95997c54e65abe7daf6b0fc9698867696e6765726665726e2e76616c656e6361726f6173742e636f6d",
-        "ping": 153
+        "ping": 141
+      },
+      {
+        "url": "https://t.me/proxy?server=cherrystone.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
+        "server": "cherrystone.valencaroast.com",
+        "port": 8443,
+        "secret": "ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d",
+        "ping": 164
       }
     ]
   },
@@ -3351,6 +3351,21 @@
         "port": 8443,
         "secret": "ee6484f31196aa8e592a4c8f74c2f263cb6f7263686172642e7175696e63656261726e2e636f6d",
         "ping": 126
+      }
+    ]
+  },
+  {
+    "message_id": 244,
+    "source": "ProxyMTProto/54705",
+    "published_at": 1798912856,
+    "last_checked_at": 1798912856,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=5.222.131.252&port=8080&secret=dd104462821249bd7ac519130220c25d09",
+        "server": "5.222.131.252",
+        "port": 8080,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "ping": 130
       }
     ]
   }
