@@ -3257,5 +3257,20 @@
         "ping": 154
       }
     ]
+  },
+  {
+    "message_id": 235,
+    "source": "ProxyMTProto/54685",
+    "published_at": 1798871443,
+    "last_checked_at": 1798871443,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=62.60.223.155&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+        "server": "62.60.223.155",
+        "port": 8080,
+        "secret": "EERighJJvXrFGRMCIMJdCQ",
+        "ping": 139
+      }
+    ]
   }
 ]
