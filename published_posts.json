@@ -888,14 +888,14 @@
     "message_id": 103,
     "source": "ProxyMTProto/54347",
     "published_at": 1797957331,
-    "last_checked_at": 1798823126,
+    "last_checked_at": 1798895435,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
         "server": "awd.subaru-volga.com",
         "port": 443,
         "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-        "ping": 177
+        "ping": 213
       }
     ]
   },
@@ -1265,21 +1265,21 @@
     "message_id": 125,
     "source": "ProxyMTProto/54420",
     "published_at": 1798173049,
-    "last_checked_at": 1798823126,
+    "last_checked_at": 1798895435,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=ordERs.cedarbakes.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de6f616b2e74617276656e6c6f6769632e636f6d",
         "server": "ordERs.cedarbakes.com",
         "port": 8443,
         "secret": "ee043f83af69788e6f32fbfc6b678b86de6f616b2e74617276656e6c6f6769632e636f6d",
-        "ping": 206
+        "ping": 156
       },
       {
         "url": "https://t.me/proxy?server=cataLog.tamarwood.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de616c646572706174682e6272656e6b746563682e636f6d",
         "server": "cataLog.tamarwood.com",
         "port": 8443,
         "secret": "ee043f83af69788e6f32fbfc6b678b86de616c646572706174682e6272656e6b746563682e636f6d",
-        "ping": 214
+        "ping": 160
       }
     ]
   },
@@ -3101,28 +3101,21 @@
     "message_id": 229,
     "source": "ProxyMTProto/54673",
     "published_at": 1798823127,
-    "last_checked_at": 1798823127,
+    "last_checked_at": 1798895435,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=95.217.193.214&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "95.217.193.214",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 159
-      },
-      {
-        "url": "https://t.me/proxy?server=135.181.74.189&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-        "server": "135.181.74.189",
-        "port": 443,
-        "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 161
+        "ping": 140
       },
       {
         "url": "https://t.me/proxy?server=95.217.193.223&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
         "server": "95.217.193.223",
         "port": 443,
         "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-        "ping": 172
+        "ping": 149
       }
     ]
   },
