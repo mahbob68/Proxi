@@ -3368,5 +3368,27 @@
         "ping": 130
       }
     ]
+  },
+  {
+    "message_id": 245,
+    "source": "ProxyMTProto/54707",
+    "published_at": 1798918242,
+    "last_checked_at": 1798918242,
+    "proxies": [
+      {
+        "url": "https://t.me/proxy?server=orchArdloaF.com&port=8443&secret=ee6619813473c949b362d842248e19eb746f7263686172646c6f61662e636f6d",
+        "server": "orchArdloaF.com",
+        "port": 8443,
+        "secret": "ee6619813473c949b362d842248e19eb746f7263686172646c6f61662e636f6d",
+        "ping": 149
+      },
+      {
+        "url": "https://t.me/proxy?server=Harborkiln.com&port=8443&secret=ee6619813473c949b362d842248e19eb74686172626f726b696c6e2e636f6d",
+        "server": "Harborkiln.com",
+        "port": 8443,
+        "secret": "ee6619813473c949b362d842248e19eb74686172626f726b696c6e2e636f6d",
+        "ping": 186
+      }
+    ]
   }
 ]
