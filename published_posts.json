@@ -2732,14 +2732,14 @@
     "message_id": 205,
     "source": "ProxyMTProto/54623",
     "published_at": 1798704054,
-    "last_checked_at": 1798776059,
+    "last_checked_at": 1798848329,
     "proxies": [
       {
         "url": "https://t.me/proxy?server=russia.knox-proxy.world&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
         "server": "russia.knox-proxy.world",
         "port": 4515,
         "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
-        "ping": 301
+        "ping": 229
       }
     ]
   },
